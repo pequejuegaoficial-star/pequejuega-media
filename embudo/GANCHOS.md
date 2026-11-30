@@ -38,3 +38,8 @@ El gancho es el titular del fotograma 0 (máx. 7 palabras, 2–3 resaltadas). En
 | contrario | 1 | 38 | 69,4 % |
 | gratis | 1 | 84 | 65,8 % |
 Muestra insuficiente en todos: es solo el punto de partida.
+
+## Resultados (se actualiza cada lunes)
+| Fecha | Datos (Instagram, acumulado) | Decisión |
+|---|---|---|
+| 30-nov | n por tipo: problema 7, número/tiempo 5, resultado 3, gratis 2, contrario 1 (18 reels hasta el 29-nov). Abandono < 3 s (mediana): número/tiempo 67,3 % · problema 68,9 % · resultado 73,3 % · gratis 76,7 % · contrario 69,4 %. Tiempo medio: problema 3,7 s · gratis 3,4 s · número/tiempo 3,2 s · resultado 2,6 s. TikTok (TikTok Studio, 25–28 nov, todos "gratis"): 195–232 visualizaciones, tiempo medio 2–3 s. | SIN CAMBIOS. Resultado es el peor, pero solo 4,4 puntos sobre la mediana del resto (regla: ≥ 5). Número/tiempo tiene el mejor abandono con n = 5 pero peor tiempo medio que problema → no "gana". Ojo: los reels del 24 al 29-nov tienen 1–17 visualizaciones en Instagram y sus % no son fiables. |
