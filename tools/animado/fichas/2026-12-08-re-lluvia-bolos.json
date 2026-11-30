@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-08",
+ "slug": "re-lluvia-bolos",
+ "semilla": 47,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "pregunta reto",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · DÍA DE LLUVIA",
+   "titulo": "¿Tu peque tira los *3 bolos*?",
+   "sub": "Y 2 juegos más para días de lluvia",
+   "dibujo": "nube-lluvia"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Bolos con botellas de plástico",
+   "dibujo": "bolos",
+   "sub": "Una pelota blanda y a contar cuántos caen"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Un circuito de cojines",
+   "dibujo": "cojines",
+   "sub": "Por encima, por debajo y a gatas"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Pesca de tapones en un barreño",
+   "dibujo": "pesca-tapones",
+   "sub": "Con un colador, y tú siempre al lado"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Cuéntanos en comentarios cuántos tiró",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

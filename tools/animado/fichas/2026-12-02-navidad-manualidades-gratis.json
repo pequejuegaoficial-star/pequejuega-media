@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-02",
+ "slug": "navidad-manualidades-gratis",
+ "semilla": 26,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "gratis (control)",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · NAVIDAD",
+   "titulo": "3 manualidades de Navidad *gratis* hoy",
+   "sub": "Con papel, cinta y crayones",
+   "dibujo": "arbol-navidad"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un árbol en la pared con cinta de papel",
+   "dibujo": "cinta",
+   "sub": "Tu peque le pega adornos de papel"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Estrellas coloreadas para colgar",
+   "dibujo": "icono:stars",
+   "sub": "Con crayones y un hilo, tú las recortas"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Copos de papel para la ventana",
+   "dibujo": "copo-nieve",
+   "sub": "Dobla, recorta y que tu peque los pegue"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Y muchas más en nuestro cuaderno de Navidad",
+   "dibujo": "portada:navidad",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

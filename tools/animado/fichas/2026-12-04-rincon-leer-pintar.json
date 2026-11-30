@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-04",
+ "slug": "rincon-leer-pintar",
+ "semilla": 32,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "curiosidad",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "PUBLICIDAD",
+   "titulo": "¿Por qué los cuentos van *de frente*?",
+   "sub": "Un rincón para leer y pintar en casa",
+   "dibujo": "estanteria-cuentos"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Cuentos de frente y a su altura",
+   "dibujo": "icono:books",
+   "sub": "Ve las portadas y elige su cuento"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Una estantería baja para sus cosas",
+   "dibujo": "estanteria-cuentos",
+   "sub": "Cuentos y juguetes al alcance de su mano"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Una pizarra con caballete al lado",
+   "dibujo": "caballete",
+   "sub": "Para dibujar lo que acaba de leer"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Las 3 ideas, en un solo sitio",
+   "dibujo": "caballete",
+   "boton": "Lista completa en el enlace del perfil"
+  }
+ ]
+}

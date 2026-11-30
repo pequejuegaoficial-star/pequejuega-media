@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-07",
+ "slug": "calcetin-sin-pareja",
+ "semilla": 38,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "contrario",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · MANUALIDAD",
+   "titulo": "Calcetín sin pareja: *no lo tires*",
+   "sub": "Sirve para 3 juegos en casa",
+   "dibujo": "icono:sock"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un títere que habla con tu voz",
+   "dibujo": "titere-calcetin",
+   "sub": "Ojos con marcador y a contar un cuento"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Pelotas blandas para encestar",
+   "dibujo": "icono:basket",
+   "sub": "Calcetines hechos bola y el cesto de la ropa"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "La bolsa misteriosa: ¿qué hay dentro?",
+   "dibujo": "icono:hand-stop",
+   "sub": "Mete una cuchara y que lo adivine tocando"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo y busca ese calcetín",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

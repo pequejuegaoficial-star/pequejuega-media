@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-06",
+ "slug": "re-prismaticos-rollos",
+ "semilla": 44,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "curiosidad",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · MANUALIDAD",
+   "titulo": "¿Qué se hace con *2 rollos* de papel?",
+   "sub": "Una manualidad en 3 pasos",
+   "dibujo": "lupa-colores"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Pega dos rollos de papel juntos",
+   "dibujo": "rollos-papel",
+   "sub": "Con cinta adhesiva o pegamento"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Que tu peque los decore a su manera",
+   "dibujo": "lapices",
+   "sub": "Crayones, marcadores o stickers"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Un cordón y a buscar pájaros",
+   "dibujo": "prismaticos",
+   "sub": "Son unos prismáticos: por la ventana o en el parque"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para el próximo rollo vacío",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

@@ -1,21 +1,21 @@
-fecha,hora,formato,tipo,animado,retencion,post,ig_visualizaciones,ig_tiempo_medio_s,ig_abandono_3s_pct,tiktok_visualizaciones,fecha_medicion,en_test,gancho_tipo
-2026-11-04,19:00,lista 3 ideas,gratis,no,no,414565777,110,5.084,60.8,,2026-11-23,no,número/tiempo
-2026-11-05,10:00,actividad de calma,gratis,no,no,417030439,76,2.699,83.3,,2026-11-23,no,problema
-2026-11-06,10:00,plan de fin de semana,gratis,no,no,417030489,84,4.171,65.8,,2026-11-23,no,gratis
-2026-11-07,10:00,día de lluvia,gratis,no,no,417030560,41,3.687,64.9,,2026-11-23,no,problema
-2026-11-10,10:00,manualidad fácil,gratis,no,no,419859929,38,2.937,69.4,,2026-11-23,sí,contrario
-2026-11-12,18:00,ruta en el parque,gratis,sí,no,424960824,49,1.841,89.4,,2026-11-23,sí,resultado
-2026-11-13,18:00,plan de fin de semana,gratis,sí,no,424960852,111,3.738,74.0,,2026-11-23,sí,problema
-2026-11-14,10:00,actividad de calma,gratis,sí,no,424960891,113,2.864,69.2,,2026-11-23,sí,resultado
-2026-11-15,18:00,lista 3 ideas,gratis,sí,no,424960922,107,3.213,79.0,,2026-11-23,sí,número/tiempo
-2026-11-16,10:00,día de lluvia,gratis,sí,no,424960940,131,6.882,68.9,,2026-11-23,sí,problema
-2026-11-18,18:00,actividad de calma,cuaderno,sí,no,430685003,25,4.041,75.0,,2026-11-23,sí,problema
-2026-11-20,10:00,lista 3 ideas,gratis,sí,no,430685319,109,4.159,67.3,,2026-11-23,sí,número/tiempo
-2026-11-21,18:00,manualidad fácil,gratis,sí,no,430685330,104,2.969,65.0,,2026-11-23,sí,número/tiempo
-2026-11-22,10:00,idea para regalar,cuaderno,sí,no,430685341,46,3.407,63.4,,2026-11-23,sí,problema
-2026-11-24,18:00,día de lluvia,gratis,sí,no,430685355,,,,,,sí,problema
-2026-11-26,10:00,idea para regalar,afiliado,sí,sí,438351892,,,,,,sí,número/tiempo
-2026-11-28,10:00,ruta en el parque,gratis,sí,sí,438351909,,,,,,sí,gratis
-2026-11-29,18:00,plan de fin de semana,cuaderno,sí,sí,438351923,,,,,,sí,resultado
-2026-11-30,18:00,manualidad fácil,gratis,sí,sí,438351941,,,,,,sí,gratis
-2026-12-01,10:00,lista 3 ideas,gratis,sí,sí,439320506,,,,,,sí,urgencia de calendario
+fecha,hora,formato,tipo,animado,retencion,post,ig_visualizaciones,ig_tiempo_medio_s,ig_abandono_3s_pct,tiktok_visualizaciones,fecha_medicion,en_test,gancho_tipo,ig_comentarios,ig_guardados,ig_compartidos,tiktok_tiempo_medio_s,dias_publicado
+2026-11-04,19:00,lista 3 ideas,gratis,no,no,414565777,110,5.084,60.8,,2026-11-30,no,número/tiempo,0,0,0,,26
+2026-11-05,10:00,actividad de calma,gratis,no,no,417030439,76,2.699,83.3,,2026-11-30,no,problema,0,0,0,,25
+2026-11-06,10:00,plan de fin de semana,gratis,no,no,417030489,84,4.171,65.8,,2026-11-30,no,gratis,0,0,0,,24
+2026-11-07,10:00,día de lluvia,gratis,no,no,417030560,41,3.687,64.9,,2026-11-30,no,problema,0,0,0,,23
+2026-11-10,10:00,manualidad fácil,gratis,no,no,419859929,38,2.937,69.4,,2026-11-30,sí,contrario,0,0,0,,20
+2026-11-12,18:00,ruta en el parque,gratis,sí,no,424960824,49,1.841,89.4,,2026-11-30,sí,resultado,0,0,0,,18
+2026-11-13,18:00,plan de fin de semana,gratis,sí,no,424960852,111,3.738,74.0,,2026-11-30,sí,problema,0,0,0,,17
+2026-11-14,10:00,actividad de calma,gratis,sí,no,424960891,113,2.864,69.2,,2026-11-30,sí,resultado,0,0,0,,16
+2026-11-15,18:00,lista 3 ideas,gratis,sí,no,424960922,107,3.213,79.0,,2026-11-30,sí,número/tiempo,0,0,0,,15
+2026-11-16,10:00,día de lluvia,gratis,sí,no,424960940,131,6.882,68.9,,2026-11-30,sí,problema,2,1,0,,14
+2026-11-18,18:00,actividad de calma,cuaderno,sí,no,430685003,25,4.041,75.0,254,2026-11-30,sí,problema,0,0,0,1,12
+2026-11-20,10:00,lista 3 ideas,gratis,sí,no,430685319,109,4.131,67.3,0,2026-11-30,sí,número/tiempo,0,1,1,0,10
+2026-11-21,18:00,manualidad fácil,gratis,sí,no,430685330,109,2.875,66.7,0,2026-11-30,sí,número/tiempo,0,0,0,0,9
+2026-11-22,10:00,idea para regalar,cuaderno,sí,no,430685341,114,3.436,68.0,242,2026-11-30,sí,problema,0,0,0,1,8
+2026-11-24,18:00,día de lluvia,gratis,sí,no,430685355,7,3.131,60.0,0,2026-11-30,sí,problema,0,0,0,0,6
+2026-11-26,10:00,idea para regalar,afiliado,sí,sí,438351892,1,0.14,100.0,209,2026-11-30,sí,número/tiempo,0,0,0,1,4
+2026-11-28,10:00,ruta en el parque,gratis,sí,sí,438351909,17,2.668,87.5,232,2026-11-30,sí,gratis,0,0,0,3,2
+2026-11-29,18:00,plan de fin de semana,cuaderno,sí,sí,438351923,16,2.613,73.3,,2026-11-30,sí,resultado,0,0,0,,1
+2026-11-30,18:00,manualidad fácil,gratis,sí,sí,438351941,,,,,,sí,gratis,,,,,
+2026-12-01,10:00,lista 3 ideas,gratis,sí,sí,439320506,,,,,,sí,urgencia de calendario,,,,,

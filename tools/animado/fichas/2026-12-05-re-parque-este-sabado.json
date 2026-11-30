@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-05",
+ "slug": "re-parque-este-sabado",
+ "semilla": 41,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "urgencia de calendario",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · ESTE SÁBADO",
+   "titulo": "Plan de parque para *este sábado*",
+   "sub": "3 retos que no cuestan nada",
+   "dibujo": "arbol"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Encuentra hojas de 3 colores",
+   "dibujo": "hojas",
+   "sub": "Y ordénalas de la más grande a la más pequeña"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Salta de sombra en sombra",
+   "dibujo": "salto-sombras",
+   "sub": "Si pisas el sol, vuelves a empezar"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Imita a los pájaros que veas",
+   "dibujo": "pajaro",
+   "sub": "¿Cómo canta? ¿Cómo camina?"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para el sábado",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

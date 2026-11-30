@@ -178,7 +178,8 @@ y['A1'] = 'Visualizaciones diarias del canal de YouTube (Metricool YTEV02; no ha
 cab(y, 2, ['Fecha', 'Día', 'Visualizaciones del canal', '¿Se publicó un Short ese día?'], [12, 11, 14, 16])
 yt = {'2026-11-04': 194, '2026-11-05': 231, '2026-11-06': 1, '2026-11-07': 1021, '2026-11-08': 3, '2026-11-09': 2, '2026-11-10': 476,
       '2026-11-11': 86, '2026-11-12': 115, '2026-11-13': 232, '2026-11-14': 227, '2026-11-15': 24, '2026-11-16': 7, '2026-11-17': 12,
-      '2026-11-18': 222, '2026-11-19': 11, '2026-11-20': 116}
+      '2026-11-18': 222, '2026-11-19': 11, '2026-11-20': 116, '2026-11-21': 45, '2026-11-22': 70, '2026-11-23': 30,
+      '2026-11-24': 155}
 for i, (k, v) in enumerate(sorted(yt.items()), 3):
     y.cell(i, 1, dt.date.fromisoformat(k)).number_format = 'dd/mm/yyyy'
     y.cell(i, 2, f'=CHOOSE(WEEKDAY(A{i},2),"lunes","martes","miércoles","jueves","viernes","sábado","domingo")')
@@ -187,7 +188,7 @@ for i, (k, v) in enumerate(sorted(yt.items()), 3):
 yl = 2 + len(yt)
 y.cell(yl + 2, 1, 'Media con Short publicado').font = BB; y.cell(yl + 2, 3, f'=AVERAGEIF(D3:D{yl},"sí",C3:C{yl})').number_format = '0'
 y.cell(yl + 3, 1, 'Media sin Short').font = BB; y.cell(yl + 3, 3, f'=AVERAGEIF(D3:D{yl},"no",C3:C{yl})').number_format = '0'
-y.cell(yl + 4, 1, 'Metricool aún no tiene los días 21–23 nov. Lectura: las visualizaciones del canal llegan casi todas el día en que sale un Short → la frecuencia importa en YouTube.').font = B
+y.cell(yl + 4, 1, 'Metricool (30-nov) aún no tiene los días 25–30 nov. Lectura: las visualizaciones del canal llegan casi todas el día en que sale un Short → la frecuencia importa en YouTube.').font = B
 
 # ---------------------------------------------------------------- 6. Calendario
 if os.path.exists(CAL):

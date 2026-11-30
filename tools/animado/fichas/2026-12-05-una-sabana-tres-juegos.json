@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-05",
+ "slug": "una-sabana-tres-juegos",
+ "semilla": 35,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · PLAN DE SÁBADO",
+   "titulo": "*15 minutos* con 1 sábana",
+   "sub": "3 juegos para el salón, sin comprar nada",
+   "dibujo": "reloj"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Paracaídas con pelotas encima",
+   "dibujo": "sabana",
+   "sub": "Agítenla entre los dos sin que se caigan"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "El fantasma escondido: ¿dónde está?",
+   "dibujo": "icono:eye",
+   "sub": "Se tapa con la sábana y tú lo buscas"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Olas de mar para pasar por debajo",
+   "dibujo": "barco-papel",
+   "sub": "Sube y baja la sábana: ¡corre antes de que baje!"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para este fin de semana",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

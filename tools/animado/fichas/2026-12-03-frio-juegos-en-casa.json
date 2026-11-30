@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-03",
+ "slug": "frio-juegos-en-casa",
+ "semilla": 29,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "problema",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · TARDE EN CASA",
+   "titulo": "¿Hace frío y tu peque *no para*?",
+   "sub": "3 juegos para moverse dentro de casa",
+   "dibujo": "pelota"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Congelados: bailan y se paran",
+   "dibujo": "musica",
+   "sub": "Cuando paras la música, ¡todos quietos!"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Carrera de animales por el pasillo",
+   "dibujo": "icono:paw",
+   "sub": "Como un oso, como una rana, como un pingüino"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Un globo que no toca el suelo",
+   "dibujo": "globos",
+   "sub": "Con las manos, la cabeza o un rollo de papel"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para la próxima tarde de frío",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}
