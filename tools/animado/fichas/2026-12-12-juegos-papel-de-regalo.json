@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-12",
+ "slug": "juegos-papel-de-regalo",
+ "semilla": 50,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "gratis (control)",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · FIN DE SEMANA",
+   "titulo": "3 juegos *gratis* con papel de regalo",
+   "sub": "Antes de tirar lo que sobra",
+   "dibujo": "papel-regalo"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Guerra de bolas de nieve en el salón",
+   "dibujo": "bolas-papel",
+   "sub": "Bolas de papel arrugado: no hacen daño"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Envuelve un juguete: ¿qué es?",
+   "dibujo": "regalo",
+   "sub": "Que lo adivine tocando antes de abrir"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Un camino de papel para sus carritos",
+   "dibujo": "carretera",
+   "sub": "Pégalo al suelo con cinta de papel"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para cuando abran los regalos",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

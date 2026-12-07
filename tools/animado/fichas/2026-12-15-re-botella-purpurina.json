@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-15",
+ "slug": "re-botella-purpurina",
+ "semilla": 62,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "curiosidad",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · ACTIVIDAD DE CALMA",
+   "titulo": "¿Para qué sirve una botella *con purpurina*?",
+   "sub": "Para bajar el ritmo antes de dormir",
+   "dibujo": "botella-calma"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Botella de plástico con agua tibia",
+   "dibujo": "gota",
+   "sub": "Llénala hasta tres cuartos"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Purpurina y pegamento transparente",
+   "dibujo": "pegamento",
+   "sub": "El pegamento hace que caiga despacio"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Agítala y mírenla caer juntos",
+   "dibujo": "botella-calma",
+   "sub": "El tapón lo cierra y pega siempre un adulto"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para la hora de dormir",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

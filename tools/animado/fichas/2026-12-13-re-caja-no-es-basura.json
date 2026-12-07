@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-13",
+ "slug": "re-caja-no-es-basura",
+ "semilla": 59,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "contrario",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · 3 JUEGOS",
+   "titulo": "Esa caja *no es basura*",
+   "sub": "Son 3 juegos antes de reciclarla",
+   "dibujo": "caja"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un auto para sentarse",
+   "dibujo": "coche",
+   "sub": "Ruedas y volante con marcador"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Un túnel para gatear en el pasillo",
+   "dibujo": "tunel",
+   "sub": "Abre los dos lados y listo"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Una casa para pintar por dentro",
+   "dibujo": "casa-carton",
+   "sub": "Crayones y a decorar las paredes"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para la próxima caja que llegue",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-11",
+ "slug": "navidad-que-colorea",
+ "semilla": 47,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "pregunta reto",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "CUADERNO DE NAVIDAD",
+   "titulo": "*¿Árbol o estrella?* Tu peque elige primero",
+   "sub": "Para peques de 2 a 5 años",
+   "dibujo": "portada:navidad"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Deja que elija su dibujo de Navidad",
+   "dibujo": "arbol-navidad",
+   "sub": "Árbol, estrella, regalos: tu peque decide"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Coloréalo a su lado con crayones",
+   "dibujo": "cera",
+   "sub": "Tú uno, tu peque otro"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Recórtalo y cuélgalo en el árbol",
+   "dibujo": "tijeras",
+   "sub": "Tijeras de punta redonda, siempre contigo"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Cuéntanos en comentarios cuál eligió",
+   "dibujo": "portada:navidad",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

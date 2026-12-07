@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-09",
+ "slug": "regalo-cuaderno-100",
+ "semilla": 41,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "urgencia de calendario",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "IDEA PARA REGALAR",
+   "titulo": "Regalo de Navidad: quedan *16 días*",
+   "sub": "Uno que se usa cada tarde",
+   "dibujo": "portada:100"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Envuélvelo con crayones gruesos",
+   "dibujo": "papel-regalo",
+   "sub": "Listo para estrenar el mismo día"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Una lámina cada tarde de vacaciones",
+   "dibujo": "calendario",
+   "sub": "100 dibujos: letras, números y animales"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Dile en voz alta qué está pintando",
+   "dibujo": "lapices",
+   "sub": "Colorear juntos también es jugar"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: 100 dibujos para aprender",
+   "dibujo": "portada:100",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

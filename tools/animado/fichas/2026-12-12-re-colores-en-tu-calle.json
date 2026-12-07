@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-12",
+ "slug": "re-colores-en-tu-calle",
+ "semilla": 56,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "pregunta reto",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · FIN DE SEMANA",
+   "titulo": "¿Cuántos colores encuentras *en tu calle*?",
+   "sub": "Un plan entero sin salir del barrio",
+   "dibujo": "lupa-colores"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Paseo buscando rojo, amarillo y verde",
+   "dibujo": "icono:walk",
+   "sub": "Tu peque cuenta y tú apuntas"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "En el mercado, una fruta nueva",
+   "dibujo": "cesta-fruta",
+   "sub": "Que la elija y la pruebe en casa"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Tarde de cocina: brochetas de fruta",
+   "dibujo": "brocheta",
+   "sub": "El palillo lo maneja siempre un adulto"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Cuéntanos cuántos colores encontraron",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-14",
+ "slug": "calma-con-algodon",
+ "semilla": 53,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · ACTIVIDAD DE CALMA",
+   "titulo": "*10 minutos* de calma con algodón",
+   "sub": "3 juegos tranquilos en la mesa",
+   "dibujo": "algodon-pinza"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Pasa copos de algodón con una pinza",
+   "dibujo": "algodon-pinza",
+   "sub": "De un bol a otro, sin prisa"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Sopla una bola con una pajita",
+   "dibujo": "icono:cloud",
+   "sub": "Una carrera lenta de lado a lado de la mesa"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Un muñeco de nieve de algodón",
+   "dibujo": "copo-nieve",
+   "sub": "Pega el algodón sobre un dibujo en papel"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para la próxima tarde en casa",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}
