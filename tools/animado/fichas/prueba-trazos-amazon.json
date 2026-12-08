@@ -1,0 +1,18 @@
+{
+ "fecha": "2026-12-14",
+ "slug": "prueba-trazos-amazon",
+ "semilla": 44,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "problema",
+ "libro": "trazos",
+ "cta": "amazon",
+ "escenas": [
+  { "tipo": "gancho", "etiqueta": "ANTES DE ESCRIBIR", "titulo": "¿Coge mal el lápiz? *Empieza aquí*", "sub": "Trazos de lo más fácil a lo más difícil", "dibujo": "portada:trazos" },
+  { "tipo": "idea", "n": 1, "titulo": "Primero rectas, luego olas y caracoles", "dibujo": "lapices", "sub": "Un trazo nuevo cada día" },
+  { "tipo": "idea", "n": 2, "titulo": "Siempre desde el punto gordo", "dibujo": "icono:pencil", "sub": "Y siguiendo la flecha" },
+  { "tipo": "idea", "n": 3, "titulo": "Pocos minutos y sin prisa", "dibujo": "icono:medal", "sub": "Celebra cada ficha terminada" },
+  { "tipo": "paginas" },
+  { "tipo": "cierre", "frase": "Nuestro cuaderno: Mis primeros trazos", "dibujo": "portada:trazos", "boton": "Comenta LIBRO 👇 y te lo mando" }
+ ]
+}

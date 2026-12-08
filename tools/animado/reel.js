@@ -25,8 +25,17 @@ function iconos(ficha) {            // SVG de los iconos "icono:nombre" (Tabler 
     if (!fs.existsSync(f)) throw new Error(`Portada "${k}" no está en tools/animado/portadas (hay: libro-100, libro-50, libro-navidad, libro-recortar, libro-reyes, libro-trazos).`);
     out['portada:' + k] = 'data:image/jpeg;base64,' + fs.readFileSync(f).toString('base64');
   }
+  if (ficha.libro) {                 // reels de venta de un libro: 3 páginas reales del interior (paginas/libro-<clave>-1..3.jpg)
+    for (let i = 1; i <= 3; i++) {
+      const f = path.join(DIR, 'paginas', `libro-${ficha.libro}-${i}.jpg`);
+      if (!fs.existsSync(f)) throw new Error(`Falta tools/animado/paginas/libro-${ficha.libro}-${i}.jpg`);
+      out['pagina:' + i] = 'data:image/jpeg;base64,' + fs.readFileSync(f).toString('base64');
+    }
+    out['portada:' + ficha.libro] = 'data:image/jpeg;base64,' + fs.readFileSync(path.join(DIR, 'portadas', 'libro-' + ficha.libro + '.jpg')).toString('base64');
+  }
   return out;
 }
+const LIBROS = JSON.parse(fs.readFileSync(path.join(DIR, 'libros.json'), 'utf8'));
 function validar(f) {
   const err = [];
   if (!/^\d{4}-\d{2}-\d{2}$/.test(f.fecha || '')) err.push('fecha AAAA-MM-DD');
@@ -34,6 +43,10 @@ function validar(f) {
   const E = f.escenas || [];
   if (!E.length || E[0].tipo !== 'gancho') err.push('la primera escena debe ser tipo "gancho"');
   if (!E.length || E[E.length - 1].tipo !== 'cierre') err.push('la última escena debe ser tipo "cierre"');
+  if (f.libro) {        // desde 8-dic-2026: reel de venta con estilo del libro y prueba A/B del cierre
+    if (!LIBROS[f.libro] || f.libro[0] === '_') err.push('libro debe ser una clave de libros.json (' + Object.keys(LIBROS).filter(k => k[0] !== '_').join(', ') + ')');
+    if (!['amazon', 'libro'].includes(f.cta)) err.push('cta debe ser "amazon" (busca en Amazon) o "libro" (comenta LIBRO)');
+  }
   if (err.length) throw new Error('Ficha incorrecta: ' + err.join('; '));
 }
 async function abrir(b) {
@@ -67,7 +80,7 @@ const run = (cmd, args, stdin) => new Promise((res, rej) => { const p = spawn(cm
     }
     const ficha = JSON.parse(fs.readFileSync(args[0], 'utf8')); validar(ficha);
     const pg = await abrir(b);
-    const info = await pg.evaluate(([f, ic]) => window.montar(f, ic), [ficha, iconos(ficha)]);
+    const info = await pg.evaluate(([f, ic, lb]) => window.montar(f, ic, lb), [ficha, iconos(ficha), ficha.libro ? LIBROS[ficha.libro] : null]);
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'reel-'));
     if (args.includes('--fotos')) {       // 0 s (portada) + un instante con todo en pantalla de cada escena
       const ts = [0, ...info.cortes.slice(0, -1).map((c, i) => c + (info.cortes[i + 1] - c) * .8)];

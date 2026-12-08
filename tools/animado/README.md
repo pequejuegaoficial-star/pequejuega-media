@@ -28,6 +28,17 @@ Para comprobar la página de enlaces sin internet: `node tools/comprobar-pagina.
 - `gancho_tipo` (desde dic-2026): tipo de gancho psicológico que se prueba (lista y reglas en `embudo/GANCHOS.md`). El motor no lo usa; sirve para medir. En reels que no son de venta, "GRATIS" va en la `etiqueta`.
 - `fondo` (color) y `dur` (segundos) son opcionales en cualquier escena. `semilla` fija la música (usar 2, 5, 8, 11… para 120 pulsos/min).
 
+## Reels de venta de un libro (desde el 8-dic-2026)
+Para que se reconozca el libro y se sepa dónde comprarlo. En la ficha:
+- `"libro": "trazos"` (clave de `libros.json`: 100, 50, navidad, trazos, recortar, reyes) → las escenas toman los colores de su portada.
+- Escena `{ "tipo": "paginas" }` (4 s, antes del cierre): "ASÍ ES POR DENTRO" con 3 páginas reales (`paginas/libro-<clave>-1..3.jpg`, sacadas del PDF de KDP; las mismas que el A+) y 3 píldoras (`chips` de libros.json, o `"chips": [...]` en la escena).
+- `"cta"`, **prueba A/B, alternar en cada reel de libro**:
+  - `"amazon"`: cierre de 4 s con portada, "Está en Amazon", buscador con `busqueda` de libros.json y "o enlace directo en nuestro perfil".
+  - `"libro"`: cierre de siempre (Comenta LIBRO).
+- Descripción: añadir al final el bloque de `node tools/animado/texto-libro.js <clave> <cta> [tiktok|ig]` (sin precios: Amazon los cambia con el IVA). Poner también `"cta"` en la entrada de `tools/tiktok-semana.json` para poder comparar.
+- Búsquedas comprobadas por Jorge en amazon.es (el libro sale 1.º en orgánico): trazos, recortar. El resto (`"comprobado": false`) hay que mirarlo antes de usar la variante amazon. Ojo: encima salen anuncios patrocinados de la competencia.
+- Ejemplos: `fichas/prueba-trazos-amazon.json` y `fichas/prueba-trazos-libro.json`.
+
 ## Dibujos
 - **Propios** (`dibujos.js`, ver `catalogo.jpg`): cada pieza lleva su animación en `data-a`. Las instrucciones para añadir uno nuevo están al principio del archivo.
 - **Iconos libres**: `"dibujo": "icono:nombre"` usa un icono de Tabler Icons (licencia MIT, sin atribución obligatoria; copia de la licencia en `iconos/`). Se dibuja trazo a trazo sobre un círculo blanco. Hay una selección en `iconos/`; para otro, `npm i @tabler/icons` y copiar `icons/outline/nombre.svg`.
