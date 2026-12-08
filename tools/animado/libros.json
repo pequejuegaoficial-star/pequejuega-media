@@ -1,10 +1,10 @@
 {
- "_nota": "Datos de cada libro para los reels de venta (ficha con \"libro\": clave). fondos = colores de las escenas, sacados de la portada. busqueda = lo que se escribe en amazon.es (comprobado = Jorge vio el libro el 1.º en resultados orgánicos). paginas/ = 3 páginas reales del interior (las mismas que el A+ cuando lo hay). 8-dic: \"Peque Juega Reyes\" OK; \"Peque Juega Navidad\", \"colorear\" y \"nevera\" NO salían (nevera se autocorrige a \"peque juego\") → búsquedas más largas, sin comprobar.",
+ "_nota": "Datos de cada libro para los reels de venta (ficha con \"libro\": clave). fondos = colores de las escenas, sacados de la portada. busqueda = lo que se escribe en amazon.es (comprobado = Jorge vio el libro el 1.º en resultados orgánicos). paginas/ = 3 páginas reales del interior (las mismas que el A+ cuando lo hay). 8-dic: \"Peque Juega Reyes\" OK; \"Peque Juega Navidad\", \"colorear\" y \"nevera\" NO salían (nevera se autocorrige a \"peque juego\") → búsquedas más largas, sin comprobar. 8-dic 13:51: \"Mi primer libro para colorear Peque Juega\" → 3.º en orgánico (primera fila): válido. Navidad y nevera: Amazon autocorrige \"Juega\" a \"juego\"/\"pequeño juego\" y no sale → solo cta \"libro\".",
  "100": {
   "titulo": "Mi primer libro para colorear",
   "asin": "B0HR9HHNVJ",
   "busqueda": "Mi primer libro para colorear Peque Juega",
-  "comprobado": false,
+  "comprobado": true,
   "clave_web": "LIBRO",
   "fondos": [
    "#bae6fd",
