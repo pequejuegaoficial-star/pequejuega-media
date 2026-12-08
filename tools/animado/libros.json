@@ -1,9 +1,111 @@
 {
-  "_nota": "Datos de cada libro para los reels de venta (ficha con \"libro\": clave). fondos = colores de las escenas, sacados de la portada. busqueda = lo que se escribe en amazon.es (comprobado = Jorge vio el libro el 1.º en resultados orgánicos). paginas/ = 3 páginas reales del interior (las mismas que el A+ cuando lo hay).",
-  "100":      { "titulo": "Mi primer libro para colorear", "asin": "B0HR9HHNVJ", "busqueda": "Peque Juega colorear", "comprobado": false, "clave_web": "LIBRO",    "fondos": ["#bae6fd", "#bbf7d0", "#fde68a", "#7dd3fc"], "chips": ["100 dibujos", "Letras y números", "Una sola cara"] },
-  "50":       { "titulo": "¡Para colgar en la nevera!",    "asin": "B0HR9GYJBP", "busqueda": "Peque Juega nevera",   "comprobado": false, "clave_web": "LIBRO",    "fondos": ["#fecaca", "#fed7aa", "#fde68a", "#fca5a5"], "chips": ["50 dibujos", "Trazo grueso", "Una sola cara"] },
-  "navidad":  { "titulo": "Mi primer libro de Navidad",    "asin": "B0HRXCPXFQ", "busqueda": "Peque Juega Navidad",  "comprobado": false, "clave_web": "NAVIDAD",  "fondos": ["#fca5a5", "#bbf7d0", "#fecaca", "#fde68a"], "chips": ["50 actividades", "Colorea", "Recorta y pega"] },
-  "trazos":   { "titulo": "Mis primeros trazos",           "asin": "B0HTXBGB28", "busqueda": "Peque Juega trazos",   "comprobado": true,  "clave_web": "TRAZOS",   "fondos": ["#c4b5fd", "#bae6fd", "#ddd6fe", "#7dd3fc"], "chips": ["100 fichas", "Punto y flecha", "Números y vocales"] },
-  "recortar": { "titulo": "Aprendo a recortar",            "asin": "B0HTX52PN6", "busqueda": "Peque Juega recortar", "comprobado": true,  "clave_web": "TIJERAS",  "fondos": ["#7dd3fc", "#fde68a", "#bae6fd", "#fdba74"], "chips": ["50 láminas", "Rectas y curvas", "Recorta y pega"] },
-  "reyes":    { "titulo": "Mi primer libro de los Reyes Magos", "asin": "B0HV22JJF2", "busqueda": "Peque Juega Reyes", "comprobado": false, "clave_web": "REYES", "fondos": ["#a5b4fc", "#fde68a", "#c7d2fe", "#fcd34d"], "chips": ["50 láminas", "Coronas y adornos", "Carta a los Reyes"] }
+ "_nota": "Datos de cada libro para los reels de venta (ficha con \"libro\": clave). fondos = colores de las escenas, sacados de la portada. busqueda = lo que se escribe en amazon.es (comprobado = Jorge vio el libro el 1.º en resultados orgánicos). paginas/ = 3 páginas reales del interior (las mismas que el A+ cuando lo hay). 8-dic: \"Peque Juega Reyes\" OK; \"Peque Juega Navidad\", \"colorear\" y \"nevera\" NO salían (nevera se autocorrige a \"peque juego\") → búsquedas más largas, sin comprobar.",
+ "100": {
+  "titulo": "Mi primer libro para colorear",
+  "asin": "B0HR9HHNVJ",
+  "busqueda": "Mi primer libro para colorear Peque Juega",
+  "comprobado": false,
+  "clave_web": "LIBRO",
+  "fondos": [
+   "#bae6fd",
+   "#bbf7d0",
+   "#fde68a",
+   "#7dd3fc"
+  ],
+  "chips": [
+   "100 dibujos",
+   "Letras y números",
+   "Una sola cara"
+  ]
+ },
+ "50": {
+  "titulo": "¡Para colgar en la nevera!",
+  "asin": "B0HR9GYJBP",
+  "busqueda": "Peque Juega para colgar en la nevera",
+  "comprobado": false,
+  "clave_web": "LIBRO",
+  "fondos": [
+   "#fecaca",
+   "#fed7aa",
+   "#fde68a",
+   "#fca5a5"
+  ],
+  "chips": [
+   "50 dibujos",
+   "Trazo grueso",
+   "Una sola cara"
+  ]
+ },
+ "navidad": {
+  "titulo": "Mi primer libro de Navidad",
+  "asin": "B0HRXCPXFQ",
+  "busqueda": "Mi primer libro de Navidad Peque Juega",
+  "comprobado": false,
+  "clave_web": "NAVIDAD",
+  "fondos": [
+   "#fca5a5",
+   "#bbf7d0",
+   "#fecaca",
+   "#fde68a"
+  ],
+  "chips": [
+   "50 actividades",
+   "Colorea",
+   "Recorta y pega"
+  ]
+ },
+ "trazos": {
+  "titulo": "Mis primeros trazos",
+  "asin": "B0HTXBGB28",
+  "busqueda": "Peque Juega trazos",
+  "comprobado": true,
+  "clave_web": "TRAZOS",
+  "fondos": [
+   "#c4b5fd",
+   "#bae6fd",
+   "#ddd6fe",
+   "#7dd3fc"
+  ],
+  "chips": [
+   "100 fichas",
+   "Punto y flecha",
+   "Números y vocales"
+  ]
+ },
+ "recortar": {
+  "titulo": "Aprendo a recortar",
+  "asin": "B0HTX52PN6",
+  "busqueda": "Peque Juega recortar",
+  "comprobado": true,
+  "clave_web": "TIJERAS",
+  "fondos": [
+   "#7dd3fc",
+   "#fde68a",
+   "#bae6fd",
+   "#fdba74"
+  ],
+  "chips": [
+   "50 láminas",
+   "Rectas y curvas",
+   "Recorta y pega"
+  ]
+ },
+ "reyes": {
+  "titulo": "Mi primer libro de los Reyes Magos",
+  "asin": "B0HV22JJF2",
+  "busqueda": "Peque Juega Reyes",
+  "comprobado": true,
+  "clave_web": "REYES",
+  "fondos": [
+   "#a5b4fc",
+   "#fde68a",
+   "#c7d2fe",
+   "#fcd34d"
+  ],
+  "chips": [
+   "50 láminas",
+   "Coronas y adornos",
+   "Carta a los Reyes"
+  ]
+ }
 }
