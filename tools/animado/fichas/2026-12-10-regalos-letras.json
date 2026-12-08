@@ -16,23 +16,23 @@
   {
    "tipo": "idea",
    "n": 1,
+   "titulo": "Un cuaderno de abecedario para colorear",
+   "dibujo": "portada:100",
+   "sub": "Una letra y un dibujo en cada página"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
    "titulo": "Letras y números con imán",
    "dibujo": "nevera",
    "sub": "En la nevera: busca la letra de su nombre"
   },
   {
    "tipo": "idea",
-   "n": 2,
+   "n": 3,
    "titulo": "Un camión de bloques con letras",
    "dibujo": "icono:truck",
    "sub": "Carga una letra y entrégala donde te diga"
-  },
-  {
-   "tipo": "idea",
-   "n": 3,
-   "titulo": "Un cuaderno de abecedario para colorear",
-   "dibujo": "portada:100",
-   "sub": "Una letra y un dibujo en cada página"
   },
   {
    "tipo": "cierre",
