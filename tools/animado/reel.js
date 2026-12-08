@@ -35,6 +35,8 @@ function iconos(ficha) {            // SVG de los iconos "icono:nombre" (Tabler 
   }
   return out;
 }
+const CATEGORIAS = JSON.parse(fs.readFileSync(path.join(REPO, 'docs', 'index.html'), 'utf8').match(/const CATEGORIAS = (\{.*?\});/)[1]);
+const PALABRAS = ['RINCON', 'LETRAS', 'PINTAR', 'REGALOS', 'LLUVIA'];   // automatizaciones de Elev8or por comentario
 const LIBROS = JSON.parse(fs.readFileSync(path.join(DIR, 'libros.json'), 'utf8'));
 function validar(f) {
   const err = [];
@@ -46,6 +48,11 @@ function validar(f) {
   if (f.libro) {        // desde 8-dic-2026: reel de venta con estilo del libro y prueba A/B del cierre
     if (!LIBROS[f.libro] || f.libro[0] === '_') err.push('libro debe ser una clave de libros.json (' + Object.keys(LIBROS).filter(k => k[0] !== '_').join(', ') + ')');
     if (!['amazon', 'libro'].includes(f.cta)) err.push('cta debe ser "amazon" (busca en Amazon) o "libro" (comenta LIBRO)');
+  }
+  if (f.afiliado) {     // desde 8-dic-2026: reel de afiliado con prueba A/B del cierre (nunca "busca en Amazon": sin nuestro enlace no hay comisión)
+    if (!CATEGORIAS[f.afiliado]) err.push('afiliado debe ser una categoría de la página de enlaces (' + Object.keys(CATEGORIAS).join(', ') + ')');
+    if (!['perfil', 'palabra'].includes(f.cta)) err.push('cta de afiliado debe ser "perfil" o "palabra"');
+    if (f.cta === 'palabra' && !PALABRAS.includes(f.afiliado)) err.push('"Comenta ' + f.afiliado + '" no tiene automatización en Elev8or (hay: ' + PALABRAS.join(', ') + '): usa cta "perfil"');
   }
   if (err.length) throw new Error('Ficha incorrecta: ' + err.join('; '));
 }
@@ -80,7 +87,7 @@ const run = (cmd, args, stdin) => new Promise((res, rej) => { const p = spawn(cm
     }
     const ficha = JSON.parse(fs.readFileSync(args[0], 'utf8')); validar(ficha);
     const pg = await abrir(b);
-    const info = await pg.evaluate(([f, ic, lb]) => window.montar(f, ic, lb), [ficha, iconos(ficha), ficha.libro ? LIBROS[ficha.libro] : null]);
+    const info = await pg.evaluate(([f, ic, lb]) => window.montar(f, ic, lb), [ficha, iconos(ficha), ficha.libro ? LIBROS[ficha.libro] : ficha.afiliado ? { categoria: CATEGORIAS[ficha.afiliado][0] } : null]);
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'reel-'));
     if (args.includes('--fotos')) {       // 0 s (portada) + un instante con todo en pantalla de cada escena
       const ts = [0, ...info.cortes.slice(0, -1).map((c, i) => c + (info.cortes[i + 1] - c) * .8)];

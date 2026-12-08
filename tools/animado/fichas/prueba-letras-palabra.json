@@ -1,0 +1,46 @@
+{
+ "fecha": "2026-12-10",
+ "slug": "prueba-letras-palabra",
+ "semilla": 44,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "PUBLICIDAD",
+   "titulo": "*3 regalos* para jugar con letras",
+   "sub": "Para peques de 2 a 5 años",
+   "dibujo": "letras-iman"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Letras y números con imán",
+   "dibujo": "nevera",
+   "sub": "En la nevera: busca la letra de su nombre"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Un camión de bloques con letras",
+   "dibujo": "icono:truck",
+   "sub": "Carga una letra y entrégala donde te diga"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Un cuaderno de abecedario para colorear",
+   "dibujo": "portada:100",
+   "sub": "Una letra y un dibujo en cada página"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Los 3, en la sección Letras del perfil",
+   "dibujo": "letras-iman",
+   "boton": "Comenta LETRAS 👇 y te mando los enlaces"
+  }
+ ],
+ "afiliado": "LETRAS",
+ "cta": "palabra"
+}

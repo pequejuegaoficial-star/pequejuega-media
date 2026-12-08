@@ -39,6 +39,14 @@ Para que se reconozca el libro y se sepa dónde comprarlo. En la ficha:
 - Búsquedas comprobadas por Jorge en amazon.es (el libro sale 1.º en orgánico): trazos, recortar. El resto (`"comprobado": false`) hay que mirarlo antes de usar la variante amazon. Ojo: encima salen anuncios patrocinados de la competencia.
 - Ejemplos: `fichas/prueba-trazos-amazon.json` y `fichas/prueba-trazos-libro.json`.
 
+## Reels de afiliado: prueba A/B del cierre (desde el 8-dic-2026)
+- En la ficha: `"afiliado": "LETRAS"` (clave de CATEGORIAS de docs/index.html) y `"cta"`, **alternando de un reel de afiliado al siguiente**:
+  - `"perfil"`: cierre de 4 s con `frase`, un botón "Enlace del perfil → <categoría>" e "Instagram @pequejuega.oficial".
+  - `"palabra"`: cierre de siempre con `"boton": "Comenta LETRAS 👇 y te mando los enlaces"` (solo RINCON, LETRAS, PINTAR, REGALOS, LLUVIA tienen automatización en Elev8or; con otra categoría, usar "perfil").
+- NUNCA "busca en Amazon" en afiliados: una compra sin nuestro enlace no da comisión.
+- Descripción: `node tools/animado/texto-libro.js LETRAS perfil|palabra [ig|tiktok]` (+ "Publi" al principio, como siempre). En TikTok no hay enlace en el perfil: el texto manda a Instagram.
+- Ejemplos: `fichas/prueba-letras-perfil.json` y `fichas/prueba-letras-palabra.json`.
+
 ## Dibujos
 - **Propios** (`dibujos.js`, ver `catalogo.jpg`): cada pieza lleva su animación en `data-a`. Las instrucciones para añadir uno nuevo están al principio del archivo.
 - **Iconos libres**: `"dibujo": "icono:nombre"` usa un icono de Tabler Icons (licencia MIT, sin atribución obligatoria; copia de la licencia en `iconos/`). Se dibuja trazo a trazo sobre un círculo blanco. Hay una selección en `iconos/`; para otro, `npm i @tabler/icons` y copiar `icons/outline/nombre.svg`.
