@@ -1,5 +1,5 @@
 {
- "_nota": "Datos de cada libro para los reels de venta (ficha con \"libro\": clave). fondos = colores de las escenas, sacados de la portada. busqueda = lo que se escribe en amazon.es (comprobado = Jorge vio el libro el 1.º en resultados orgánicos). paginas/ = 3 páginas reales del interior (las mismas que el A+ cuando lo hay). 8-dic: \"Peque Juega Reyes\" OK; \"Peque Juega Navidad\", \"colorear\" y \"nevera\" NO salían (nevera se autocorrige a \"peque juego\") → búsquedas más largas, sin comprobar. 8-dic 13:51: \"Mi primer libro para colorear Peque Juega\" → 3.º en orgánico (primera fila): válido. Navidad y nevera: Amazon autocorrige \"Juega\" a \"juego\"/\"pequeño juego\" y no sale → solo cta \"libro\".",
+ "_nota": "Datos de cada libro para los reels de venta (ficha con \"libro\": clave). fondos = colores de las escenas, sacados de la portada. busqueda = lo que se escribe en amazon.es (comprobado = Jorge vio el libro el 1.º en resultados orgánicos). paginas/ = 3 páginas reales del interior (las mismas que el A+ cuando lo hay). 8-dic: \"Peque Juega Reyes\" OK; \"Peque Juega Navidad\", \"colorear\" y \"nevera\" NO salían (nevera se autocorrige a \"peque juego\") → búsquedas más largas, sin comprobar. 8-dic 13:51: \"Mi primer libro para colorear Peque Juega\" → 3.º en orgánico (primera fila): válido. Navidad y nevera: Amazon autocorrige \"Juega\" a \"juego\"/\"pequeño juego\" y no sale → solo cta \"libro\". temporada = [MM-DD desde, MM-DD hasta] en que se puede vender (null = todo el año).",
  "100": {
   "titulo": "Mi primer libro para colorear",
   "asin": "B0HR9HHNVJ",
@@ -16,7 +16,8 @@
    "100 dibujos",
    "Letras y números",
    "Una sola cara"
-  ]
+  ],
+  "temporada": null
  },
  "50": {
   "titulo": "¡Para colgar en la nevera!",
@@ -34,7 +35,8 @@
    "50 dibujos",
    "Trazo grueso",
    "Una sola cara"
-  ]
+  ],
+  "temporada": null
  },
  "navidad": {
   "titulo": "Mi primer libro de Navidad",
@@ -52,6 +54,10 @@
    "50 actividades",
    "Colorea",
    "Recorta y pega"
+  ],
+  "temporada": [
+   "11-01",
+   "12-21"
   ]
  },
  "trazos": {
@@ -70,7 +76,8 @@
    "100 fichas",
    "Punto y flecha",
    "Números y vocales"
-  ]
+  ],
+  "temporada": null
  },
  "recortar": {
   "titulo": "Aprendo a recortar",
@@ -88,7 +95,8 @@
    "50 láminas",
    "Rectas y curvas",
    "Recorta y pega"
-  ]
+  ],
+  "temporada": null
  },
  "reyes": {
   "titulo": "Mi primer libro de los Reyes Magos",
@@ -106,6 +114,10 @@
    "50 láminas",
    "Coronas y adornos",
    "Carta a los Reyes"
+  ],
+  "temporada": [
+   "12-01",
+   "01-05"
   ]
  }
 }

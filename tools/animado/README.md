@@ -1,4 +1,5 @@
 # Reels animados de Peque Juega
+> **Antes de nada lee `GUIA-REELS.md`** (reglas de contenido, estilo, orden, rotación aleatoria de libros y prueba A/B del cierre; manda sobre este README).
 
 Cada reel sale de una **ficha** (JSON) con los textos y el nombre de un dibujo por escena. El motor pone el movimiento, la música original (tools/musica.py, a 120 pulsos/min para que los cortes caigan a compás) y guarda el vídeo en `reels/`.
 

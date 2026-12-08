@@ -1,0 +1,8 @@
+{
+ "bolsa": [],
+ "historial": [
+  {"fecha": "2026-12-09", "tipo": "libro", "clave": "100", "cta": "libro", "nota": "formato antiguo, programado el 7-dic"},
+  {"fecha": "2026-12-10", "tipo": "afiliado", "clave": "LETRAS", "cta": "palabra", "nota": "formato antiguo, programado el 7-dic"},
+  {"fecha": "2026-12-11", "tipo": "libro", "clave": "navidad", "cta": "libro", "nota": "formato antiguo, programado el 7-dic"}
+ ]
+}
