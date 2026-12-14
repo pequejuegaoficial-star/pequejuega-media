@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-19",
+ "slug": "adornos-quedan-5-dias",
+ "semilla": 65,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "urgencia de calendario",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · ANTES DE NOCHEBUENA",
+   "titulo": "*Quedan 5 días*: 3 adornos para hoy",
+   "sub": "Con papel, cinta y crayones",
+   "dibujo": "guirnalda"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Una guirnalda de papel para la puerta",
+   "dibujo": "guirnalda",
+   "sub": "Triángulos de colores pegados a una cuerda"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Un muñeco de nieve de papel",
+   "dibujo": "muneco-nieve",
+   "sub": "Dos círculos y una bufanda de lana"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Copos coloreados para la ventana",
+   "dibujo": "copo-nieve",
+   "sub": "Tú recortas, tu peque colorea"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para esta tarde",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

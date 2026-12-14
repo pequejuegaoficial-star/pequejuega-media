@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-21",
+ "slug": "cocina-10-minutos",
+ "semilla": 68,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · VACACIONES EN CASA",
+   "titulo": "*10 minutos* de cocina con tu peque",
+   "sub": "3 tareas que sí puede hacer",
+   "dibujo": "cesta-fruta"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Lavar la fruta en un bol con agua",
+   "dibujo": "bol-verduras",
+   "sub": "Con un trapo al lado y sin prisa"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Decorar galletas con fruta troceada",
+   "dibujo": "icono:cookie",
+   "sub": "Tú cortas, tu peque coloca"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Poner la mesa contando platos",
+   "dibujo": "icono:tools-kitchen-2",
+   "sub": "Un plato para cada persona"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para estas vacaciones",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

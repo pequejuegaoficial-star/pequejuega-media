@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-20",
+ "slug": "re-cinta-en-el-suelo",
+ "semilla": 74,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "curiosidad",
+ "reedicion": true,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · DÍA DE LLUVIA",
+   "titulo": "*¿Para qué* cinta en el suelo?",
+   "sub": "3 juegos de interior con un solo rollo",
+   "dibujo": "cinta"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Una carretera para sus carritos",
+   "dibujo": "carretera",
+   "sub": "Curvas, cruces y un estacionamiento"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Una línea de equilibristas",
+   "dibujo": "equilibrio",
+   "sub": "Pasito a pasito sin salirse"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Una telaraña en la puerta",
+   "dibujo": "telarana",
+   "sub": "Lanza bolas de papel y que se queden pegadas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para el próximo día de lluvia",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

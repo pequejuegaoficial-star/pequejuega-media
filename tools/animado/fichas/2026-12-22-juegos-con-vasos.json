@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-22",
+ "slug": "juegos-con-vasos",
+ "semilla": 71,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · TARDE EN CASA",
+   "titulo": "*3 juegos* con vasos de plástico",
+   "sub": "Para una tarde de vacaciones",
+   "dibujo": "vasos"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Una torre de vasos para derribar",
+   "dibujo": "vasos",
+   "sub": "La montan juntos y la tira tu peque"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "¿Debajo de qué vaso está la pelota?",
+   "dibujo": "icono:ball-football",
+   "sub": "Escóndela y mueve los vasos despacio"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Encesta bolas de papel en un vaso",
+   "dibujo": "icono:basket",
+   "sub": "Cada vez un paso más lejos"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para esta semana",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

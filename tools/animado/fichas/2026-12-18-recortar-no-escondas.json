@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-18",
+ "slug": "recortar-no-escondas",
+ "semilla": 62,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "contrario",
+ "libro": "recortar",
+ "cta": "amazon",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "APRENDER A RECORTAR",
+   "titulo": "*No escondas* las tijeras: enséñale",
+   "sub": "Primeros cortes para peques de 3 a 4 años",
+   "dibujo": "portada:recortar"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Primero, tiras rectas y anchas",
+   "dibujo": "tira-recortar",
+   "sub": "Un corte, un trocito: ya es un logro"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Tijeras de punta redonda, siempre contigo",
+   "dibujo": "tijeras",
+   "sub": "Al principio, tú sujetas el papel"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Pega lo que recorta",
+   "dibujo": "pegamento",
+   "sub": "Así ve para qué sirve cada corte"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Aprendo a recortar",
+   "dibujo": "portada:recortar"
+  }
+ ]
+}

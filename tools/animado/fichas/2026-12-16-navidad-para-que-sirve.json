@@ -1,0 +1,49 @@
+{
+ "fecha": "2026-12-16",
+ "slug": "navidad-para-que-sirve",
+ "semilla": 56,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "curiosidad",
+ "libro": "navidad",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "CUADERNO DE NAVIDAD",
+   "titulo": "*¿Para qué sirve* un dibujo de Navidad?",
+   "sub": "3 usos que a tu peque le van a encantar",
+   "dibujo": "portada:navidad"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Colorea un dibujo del cuaderno",
+   "dibujo": "arbol-navidad",
+   "sub": "Árbol, estrella o regalo: elige tu peque"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Recórtalo y cuélgalo en el árbol",
+   "dibujo": "cadena-papel",
+   "sub": "Tijeras de punta redonda, siempre contigo"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Pégalo en la tarjeta de los abuelos",
+   "dibujo": "icono:mail",
+   "sub": "Un regalo hecho con sus manos"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mi primer libro de Navidad",
+   "dibujo": "portada:navidad",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

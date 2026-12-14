@@ -1,8 +1,58 @@
 {
- "bolsa": [],
+ "bolsa": [
+  "reyes",
+  "trazos",
+  "50",
+  "100"
+ ],
  "historial": [
-  {"fecha": "2026-12-09", "tipo": "libro", "clave": "100", "cta": "libro", "nota": "formato antiguo, programado el 7-dic"},
-  {"fecha": "2026-12-10", "tipo": "afiliado", "clave": "LETRAS", "cta": "palabra", "nota": "formato antiguo, programado el 7-dic"},
-  {"fecha": "2026-12-11", "tipo": "libro", "clave": "navidad", "cta": "libro", "nota": "formato antiguo, programado el 7-dic"}
+  {
+   "fecha": "2026-12-09",
+   "tipo": "libro",
+   "clave": "100",
+   "cta": "libro",
+   "nota": "formato antiguo, programado el 7-dic"
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "afiliado",
+   "clave": "LETRAS",
+   "cta": "palabra",
+   "nota": "formato antiguo, programado el 7-dic"
+  },
+  {
+   "fecha": "2026-12-11",
+   "tipo": "libro",
+   "clave": "navidad",
+   "cta": "libro",
+   "nota": "formato antiguo, programado el 7-dic"
+  },
+  {
+   "fecha": "2026-12-16",
+   "tipo": "libro",
+   "clave": "navidad",
+   "cta": "libro",
+   "cta_tocaba": "amazon",
+   "portada": "portada:navidad",
+   "titulo": "Mi primer libro de Navidad",
+   "busqueda": "Mi primer libro de Navidad Peque Juega"
+  },
+  {
+   "fecha": "2026-12-18",
+   "tipo": "libro",
+   "clave": "recortar",
+   "cta": "amazon",
+   "cta_tocaba": "amazon",
+   "portada": "portada:recortar",
+   "titulo": "Aprendo a recortar",
+   "busqueda": "Peque Juega recortar"
+  },
+  {
+   "fecha": "2026-12-17",
+   "tipo": "afiliado",
+   "clave": "PINTAR",
+   "cta": "perfil",
+   "cta_tocaba": "perfil"
+  }
  ]
 }

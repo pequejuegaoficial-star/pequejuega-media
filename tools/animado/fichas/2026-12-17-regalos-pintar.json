@@ -1,0 +1,45 @@
+{
+ "fecha": "2026-12-17",
+ "slug": "regalos-pintar",
+ "semilla": 59,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "afiliado": "PINTAR",
+ "cta": "perfil",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "PUBLICIDAD",
+   "titulo": "*3 regalos* para pintar en casa",
+   "sub": "Para peques de 2 a 5 años",
+   "dibujo": "rotuladores"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Marcadores gruesos y lavables",
+   "dibujo": "rotuladores",
+   "sub": "Fáciles de agarrar con la mano entera"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Una pizarra con caballete",
+   "dibujo": "caballete",
+   "sub": "Su rincón para dibujar de pie"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Plastilina de muchos colores",
+   "dibujo": "plastilina",
+   "sub": "Para moldear juntos en la mesa"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Los 3, con enlace en nuestro perfil",
+   "dibujo": "icono:palette"
+  }
+ ]
+}
