@@ -1,9 +1,6 @@
 {
  "bolsa": [
-  "reyes",
-  "trazos",
-  "50",
-  "100"
+  "50"
  ],
  "historial": [
   {
@@ -53,6 +50,136 @@
    "clave": "PINTAR",
    "cta": "perfil",
    "cta_tocaba": "perfil"
+  },
+  {
+   "fecha": "2026-12-23",
+   "tipo": "libro",
+   "clave": "reyes",
+   "cta": "libro",
+   "cta_tocaba": "libro",
+   "portada": "portada:reyes",
+   "titulo": "Mi primer libro de los Reyes Magos",
+   "busqueda": "Peque Juega Reyes"
+  },
+  {
+   "fecha": "2026-12-24",
+   "tipo": "libro",
+   "clave": "trazos",
+   "cta": "amazon",
+   "cta_tocaba": "amazon",
+   "portada": "portada:trazos",
+   "titulo": "Mis primeros trazos",
+   "busqueda": "Peque Juega trazos"
+  },
+  {
+   "fecha": "2026-12-25",
+   "tipo": "libro",
+   "clave": "50",
+   "cta": "libro",
+   "cta_tocaba": "libro",
+   "portada": "portada:50",
+   "titulo": "¡Para colgar en la nevera!",
+   "busqueda": "Peque Juega para colgar en la nevera"
+  },
+  {
+   "fecha": "2026-12-26",
+   "tipo": "libro",
+   "clave": "100",
+   "cta": "amazon",
+   "cta_tocaba": "amazon",
+   "portada": "portada:100",
+   "titulo": "Mi primer libro para colorear",
+   "busqueda": "Mi primer libro para colorear Peque Juega"
+  },
+  {
+   "fecha": "2026-12-27",
+   "tipo": "libro",
+   "clave": "reyes",
+   "cta": "libro",
+   "cta_tocaba": "libro",
+   "portada": "portada:reyes",
+   "titulo": "Mi primer libro de los Reyes Magos",
+   "busqueda": "Peque Juega Reyes"
+  },
+  {
+   "fecha": "2026-12-28",
+   "tipo": "libro",
+   "clave": "100",
+   "cta": "amazon",
+   "cta_tocaba": "amazon",
+   "portada": "portada:100",
+   "titulo": "Mi primer libro para colorear",
+   "busqueda": "Mi primer libro para colorear Peque Juega"
+  },
+  {
+   "fecha": "2026-12-29",
+   "tipo": "libro",
+   "clave": "recortar",
+   "cta": "libro",
+   "cta_tocaba": "libro",
+   "portada": "portada:recortar",
+   "titulo": "Aprendo a recortar",
+   "busqueda": "Peque Juega recortar"
+  },
+  {
+   "fecha": "2026-12-30",
+   "tipo": "libro",
+   "clave": "trazos",
+   "cta": "amazon",
+   "cta_tocaba": "amazon",
+   "portada": "portada:trazos",
+   "titulo": "Mis primeros trazos",
+   "busqueda": "Peque Juega trazos"
+  },
+  {
+   "fecha": "2026-12-31",
+   "tipo": "libro",
+   "clave": "50",
+   "cta": "libro",
+   "cta_tocaba": "libro",
+   "portada": "portada:50",
+   "titulo": "¡Para colgar en la nevera!",
+   "busqueda": "Peque Juega para colgar en la nevera"
+  },
+  {
+   "fecha": "2027-01-01",
+   "tipo": "libro",
+   "clave": "reyes",
+   "cta": "amazon",
+   "cta_tocaba": "amazon",
+   "portada": "portada:reyes",
+   "titulo": "Mi primer libro de los Reyes Magos",
+   "busqueda": "Peque Juega Reyes"
+  },
+  {
+   "fecha": "2027-01-02",
+   "tipo": "libro",
+   "clave": "recortar",
+   "cta": "libro",
+   "cta_tocaba": "libro",
+   "portada": "portada:recortar",
+   "titulo": "Aprendo a recortar",
+   "busqueda": "Peque Juega recortar"
+  },
+  {
+   "fecha": "2027-01-03",
+   "tipo": "libro",
+   "clave": "trazos",
+   "cta": "amazon",
+   "cta_tocaba": "amazon",
+   "portada": "portada:trazos",
+   "titulo": "Mis primeros trazos",
+   "busqueda": "Peque Juega trazos"
+  },
+  {
+   "fecha": "2027-01-04",
+   "tipo": "libro",
+   "clave": "100",
+   "cta": "libro",
+   "cta_tocaba": "libro",
+   "portada": "portada:100",
+   "titulo": "Mi primer libro para colorear",
+   "busqueda": "Mi primer libro para colorear Peque Juega"
   }
  ]
 }

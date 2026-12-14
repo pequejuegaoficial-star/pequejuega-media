@@ -1,0 +1,49 @@
+{
+ "fecha": "2026-12-29",
+ "slug": "recortar-linea-recta",
+ "semilla": 95,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "pregunta reto",
+ "libro": "recortar",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "APRENDER A RECORTAR",
+   "titulo": "*¿Ya recorta* una línea recta?",
+   "sub": "Pruébalo hoy con una tira de papel",
+   "dibujo": "portada:recortar"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Empieza con tiras rectas y anchas",
+   "dibujo": "tira-recortar",
+   "sub": "Un corte, un trocito"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Después, curvas y zigzag",
+   "dibujo": "icono:scissors",
+   "sub": "Tijeras de punta redonda, siempre contigo"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Pega lo recortado en un dibujo",
+   "dibujo": "pegamento",
+   "sub": "Así ve para qué sirve cada corte"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Aprendo a recortar",
+   "dibujo": "portada:recortar",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

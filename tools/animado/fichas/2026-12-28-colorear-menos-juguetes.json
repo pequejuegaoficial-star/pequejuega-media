@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-28",
+ "slug": "colorear-menos-juguetes",
+ "semilla": 92,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "contrario",
+ "libro": "100",
+ "cta": "amazon",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "DESPUÉS DE NAVIDAD",
+   "titulo": "Más tardes pintando y *menos juguetes*",
+   "sub": "Un cuaderno que dura todo el invierno",
+   "dibujo": "portada:100"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "100 dibujos: uno para cada tarde",
+   "dibujo": "cuaderno-abierto",
+   "sub": "Letras, números, formas y animales"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Pinten juntos y nombren lo que sale",
+   "dibujo": "icono:mood-happy",
+   "sub": "Tú al lado, sin corregir"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Por una sola cara: se recorta y se cuelga",
+   "dibujo": "nevera",
+   "sub": "Su galería en la cocina"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mi primer libro para colorear",
+   "dibujo": "portada:100"
+  }
+ ]
+}

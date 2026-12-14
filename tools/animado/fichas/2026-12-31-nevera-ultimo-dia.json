@@ -1,0 +1,49 @@
+{
+ "fecha": "2026-12-31",
+ "slug": "nevera-ultimo-dia",
+ "semilla": 101,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "urgencia de calendario",
+ "libro": "50",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "ÚLTIMO DÍA DEL AÑO",
+   "titulo": "Una tarde tranquila *para cerrar el año*",
+   "sub": "Antes de la cena de Nochevieja",
+   "dibujo": "portada:50"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un dibujo grande para pintar juntos",
+   "dibujo": "icono:palette",
+   "sub": "Trazo grueso para manos pequeñas"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Escribe el año debajo",
+   "dibujo": "icono:pencil",
+   "sub": "Tú escribes, tu peque firma con un garabato"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Cuélgalo en la nevera",
+   "dibujo": "nevera",
+   "sub": "El primer dibujo del año nuevo"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: ¡Para colgar en la nevera!",
+   "dibujo": "portada:50",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

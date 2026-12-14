@@ -1,0 +1,50 @@
+{
+ "fecha": "2026-12-23",
+ "slug": "reyes-manualidades-gratis",
+ "semilla": 77,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "gratis (control)",
+ "libro": "reyes",
+ "cta": "libro",
+ "venta_suave": true,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · ESPERANDO A LOS REYES",
+   "titulo": "*3 manualidades* gratis antes de Reyes",
+   "sub": "Coronas, carta y estrellas",
+   "dibujo": "corona-rey"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Colorea su corona de rey o de reina",
+   "dibujo": "portada:reyes",
+   "sub": "Está en nuestro cuaderno de Reyes"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Escribe juntos la carta a los Reyes",
+   "dibujo": "carta",
+   "sub": "Tú escribes, tu peque dibuja"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Una estrella para colgar en la ventana",
+   "dibujo": "estrella-colgante",
+   "sub": "Colorea, recorta y pasa un hilo"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mi primer libro de los Reyes Magos",
+   "dibujo": "portada:reyes",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

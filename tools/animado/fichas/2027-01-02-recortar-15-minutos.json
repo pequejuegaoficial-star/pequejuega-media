@@ -1,0 +1,49 @@
+{
+ "fecha": "2027-01-02",
+ "slug": "recortar-15-minutos",
+ "semilla": 107,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "libro": "recortar",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "APRENDER A RECORTAR",
+   "titulo": "*15 minutos* recortando juntos",
+   "sub": "Para peques de 3 a 4 años",
+   "dibujo": "portada:recortar"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Tiras rectas y anchas para empezar",
+   "dibujo": "tira-recortar",
+   "sub": "Un corte, un trocito: ya es un logro"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Tijeras de punta redonda, siempre contigo",
+   "dibujo": "tijeras",
+   "sub": "Al principio, tú sujetas el papel"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Recorta y pega una figura",
+   "dibujo": "pegamento",
+   "sub": "Formas sencillas sobre un dibujo"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Aprendo a recortar",
+   "dibujo": "portada:recortar",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

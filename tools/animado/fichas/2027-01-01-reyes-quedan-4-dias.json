@@ -1,0 +1,48 @@
+{
+ "fecha": "2027-01-01",
+ "slug": "reyes-quedan-4-dias",
+ "semilla": 104,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "libro": "reyes",
+ "cta": "amazon",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "CUADERNO DE REYES",
+   "titulo": "*4 días* para los Reyes: 3 manualidades",
+   "sub": "Coloréalas, recórtalas y cuélgalas",
+   "dibujo": "portada:reyes"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Su corona de rey o de reina",
+   "dibujo": "corona-rey",
+   "sub": "Colorea, recorta y ciérrala con cinta"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "La carta a los Reyes",
+   "dibujo": "carta",
+   "sub": "Dibuja lo que quiere pedir"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Una estrella para la ventana",
+   "dibujo": "estrella-colgante",
+   "sub": "Con un hilo por el agujero"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mi primer libro de los Reyes Magos",
+   "dibujo": "portada:reyes"
+  }
+ ]
+}

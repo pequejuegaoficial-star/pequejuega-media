@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-30",
+ "slug": "trazos-del-garabato",
+ "semilla": 98,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "resultado",
+ "libro": "trazos",
+ "cta": "amazon",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "ANTES DE ESCRIBIR",
+   "titulo": "Del garabato *al primer trazo*",
+   "sub": "Paso a paso, de lo fácil a lo difícil",
+   "dibujo": "portada:trazos"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Desde el punto gordo, siguiendo la flecha",
+   "dibujo": "lapiz-trazo",
+   "sub": "Así sabe dónde empezar"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Primero rectas, luego olas y caracoles",
+   "dibujo": "icono:shape",
+   "sub": "Un trazo nuevo cada día"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Al final, números y vocales",
+   "dibujo": "icono:numbers",
+   "sub": "Cuando la mano ya va sola"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mis primeros trazos",
+   "dibujo": "portada:trazos"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "fecha": "2027-01-04",
+ "slug": "colorear-100-invierno",
+ "semilla": 113,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "libro": "100",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "PARA 1 A 3 AÑOS",
+   "titulo": "*100 dibujos* para todo el invierno",
+   "sub": "Letras, números, formas y animales",
+   "dibujo": "portada:100"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un dibujo cada tarde, sin pantalla",
+   "dibujo": "cuaderno-abierto",
+   "sub": "Siéntate a su lado"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Nombren juntos letras y números",
+   "dibujo": "icono:abc",
+   "sub": "La A de avión"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Crayones gruesos, fáciles de agarrar",
+   "dibujo": "cera",
+   "sub": "Y a la nevera cuando acabe"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mi primer libro para colorear",
+   "dibujo": "portada:100",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

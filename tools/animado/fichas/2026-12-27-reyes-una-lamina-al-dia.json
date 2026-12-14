@@ -1,0 +1,49 @@
+{
+ "fecha": "2026-12-27",
+ "slug": "reyes-una-lamina-al-dia",
+ "semilla": 89,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "libro": "reyes",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "CUADERNO DE REYES",
+   "titulo": "*Una lámina al día* hasta los Reyes",
+   "sub": "Para peques de 2 a 5 años",
+   "dibujo": "portada:reyes"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Colorea a Melchor, Gaspar y Baltasar",
+   "dibujo": "corona-rey",
+   "sub": "Un rey cada día"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Recorta la estrella y cuélgala",
+   "dibujo": "estrella-colgante",
+   "sub": "Tijeras de punta redonda, siempre contigo"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Termina con su propia corona",
+   "dibujo": "corona-papel",
+   "sub": "Se cierra con cinta adhesiva"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mi primer libro de los Reyes Magos",
+   "dibujo": "portada:reyes",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

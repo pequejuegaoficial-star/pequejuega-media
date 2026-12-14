@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-24",
+ "slug": "trazos-calma-nochebuena",
+ "semilla": 80,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "libro": "trazos",
+ "cta": "amazon",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "ANTES DE ESCRIBIR",
+   "titulo": "*10 minutos* de calma antes de Nochebuena",
+   "sub": "Una ficha de trazos en la mesa",
+   "dibujo": "portada:trazos"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Una ficha de trazos con lápiz grueso",
+   "dibujo": "lapiz-trazo",
+   "sub": "Desde el punto gordo, siguiendo la flecha"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Tú a su lado, sin prisa",
+   "dibujo": "icono:hourglass",
+   "sub": "Si se cansa, mañana sigue"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Celebra la ficha terminada",
+   "dibujo": "icono:medal",
+   "sub": "Y a la nevera"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mis primeros trazos",
+   "dibujo": "portada:trazos"
+  }
+ ]
+}

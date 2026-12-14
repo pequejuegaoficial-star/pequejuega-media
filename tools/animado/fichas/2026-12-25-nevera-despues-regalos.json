@@ -1,0 +1,49 @@
+{
+ "fecha": "2026-12-25",
+ "slug": "nevera-despues-regalos",
+ "semilla": 83,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "curiosidad",
+ "libro": "50",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "PARA 1 A 3 AÑOS",
+   "titulo": "*¿Qué pintar* después de abrir los regalos?",
+   "sub": "Una tarde tranquila en casa",
+   "dibujo": "portada:50"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un dibujo grande de trazo grueso",
+   "dibujo": "cuaderno-abierto",
+   "sub": "Fácil de rellenar para manos pequeñas"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Con los crayones que acaba de abrir",
+   "dibujo": "cera",
+   "sub": "Gruesos y fáciles de agarrar"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Recórtalo y cuélgalo en la nevera",
+   "dibujo": "nevera",
+   "sub": "Cada dibujo, por una sola cara"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: ¡Para colgar en la nevera!",
+   "dibujo": "portada:50",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

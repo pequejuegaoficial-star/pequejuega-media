@@ -1,0 +1,48 @@
+{
+ "fecha": "2027-01-03",
+ "slug": "trazos-vuelta-escuela",
+ "semilla": 110,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "problema",
+ "libro": "trazos",
+ "cta": "amazon",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "ANTES DE ESCRIBIR",
+   "titulo": "¿Vuelta a la escuela? *Prepara su mano*",
+   "sub": "Trazos de lo fácil a lo difícil",
+   "dibujo": "portada:trazos"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Una ficha de trazos al día",
+   "dibujo": "lapiz-trazo",
+   "sub": "Desde el punto, siguiendo la flecha"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Pocos minutos y sin prisa",
+   "dibujo": "icono:hourglass",
+   "sub": "Mejor poco y cada día"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Celebra cada ficha terminada",
+   "dibujo": "icono:medal",
+   "sub": "Y que la enseñe en casa"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mis primeros trazos",
+   "dibujo": "portada:trazos"
+  }
+ ]
+}

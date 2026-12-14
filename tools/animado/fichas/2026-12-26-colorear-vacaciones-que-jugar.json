@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-26",
+ "slug": "colorear-vacaciones-que-jugar",
+ "semilla": 86,
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "problema",
+ "libro": "100",
+ "cta": "amazon",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "VACACIONES EN CASA",
+   "titulo": "¿Vacaciones y *no sabe* a qué jugar?",
+   "sub": "Un plan tranquilo para cada tarde",
+   "dibujo": "portada:100"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un dibujo nuevo para cada tarde",
+   "dibujo": "icono:calendar",
+   "sub": "100 dibujos: letras, números y animales"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Nombren juntos lo que pinta",
+   "dibujo": "icono:abc",
+   "sub": "La A de avión, el 3 de tres patos"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Siéntate a pintar a su lado",
+   "dibujo": "lapices",
+   "sub": "Tú uno, tu peque otro"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mi primer libro para colorear",
+   "dibujo": "portada:100"
+  }
+ ]
+}
