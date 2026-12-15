@@ -24,6 +24,13 @@ Decisión de Jorge (15-dic-2026): probar con 1 reel y pasar todos a publicación
 5. Audiencia: **"No, no está creado para niños"** (comprobar `checked`).
 6. Siguiente ×3 → Visibilidad → desplegar **Programar** → fecha en el calendario (columnas L M X J V S D; comprobar el texto del campo después) → hora escribiendo "10:00" y clic fuera → Zona horaria "Hora local (GMT +0100)" → **Programar** → aviso "Se ha programado la publicación del vídeo".
 
-## 3. Después
-- Apuntar en `tools/publicacion-nativa.json` (fecha, hora, archivo, redes, id de YouTube) y en el documento de estado.
+## 3. TikTok — TikTok Studio
+Igual que hasta ahora (documento de estado → "TIKTOK" y claude/sesion-7dic.md): `https://www.tiktok.com/tiktokstudio/upload`, file_upload, descripción `texto_tiktok` por párrafos (Escape tras @ y cada hashtag), "Programación" con fecha y hora GMT+1 (comprobar los .Picker__value antes de "Programar"), "Todo el mundo", venta de cuaderno "Avisar sobre el contenido → Tu marca", afiliado "Contenido de marca". Comprobar que aparece en Publicaciones.
+
+## 4. Cola de publicación (desde el 15-dic)
+- `tools/cola-publicacion.json` es la lista de TODO lo que hay que programar. Una entrada por reel: fecha, hora, archivo, texto_ig (IG, FB y descripción de YouTube), youtube_titulo, texto_tiktok, aviso_tiktok y `redes` = {meta, youtube, tiktok} con estado `pendiente` / `programado` / `metricool` (ya programado allí) / `caducado` (la hora pasó sin programar).
+- La tarea semanal (en la nube) AÑADE entradas en `pendiente`. La tarea manual "programar publicaciones" (la lanza Jorge con su PC encendido) programa todo lo `pendiente` con fecha futura y lo marca `programado` (con id de YouTube), commit y push tras cada reel.
+- `tools/publicacion-nativa.json` queda como registro histórico de la primera prueba.
+
+## 5. Después
 - Medir a las 48 h y 7 días en Meta Business Suite → Insights → Contenido y YouTube Studio, y comparar con los reels del mismo tipo publicados por Metricool (n ≥ 4 por tipo antes de concluir).
