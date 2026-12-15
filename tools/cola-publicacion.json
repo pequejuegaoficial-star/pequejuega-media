@@ -211,10 +211,12 @@
   "aviso_tiktok": "Tu marca",
   "redes": {
    "meta": "pendiente",
-   "youtube": "pendiente",
+   "youtube": "programado",
    "tiktok": "programado"
   },
-  "ids": {},
+  "ids": {
+   "youtube_id": "S9aAojQAlAE"
+  },
   "lote": "14-dic (chat)"
  },
  {
