@@ -79,10 +79,12 @@
   "aviso_tiktok": "Tu marca",
   "redes": {
    "meta": "pendiente",
-   "youtube": "pendiente",
+   "youtube": "programado",
    "tiktok": "programado"
   },
-  "ids": {},
+  "ids": {
+   "youtube_id": "LBiPgR3UEw8"
+  },
   "lote": "14-dic (chat)"
  },
  {
