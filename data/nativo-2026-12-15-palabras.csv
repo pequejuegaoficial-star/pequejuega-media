@@ -1,0 +1,106 @@
+red,campo,palabra,longitud,n,decidible,vis_mediana,vis_mediana_resto,tiempo_medio_s,tiempo_medio_s_resto,me_gusta,me_gusta_resto,pct_entero,pct_entero_resto,busqueda_vis,busqueda_vis_resto,pct_medio_visto,pct_medio_visto_resto
+facebook,gancho_o_titulo,3,corta,8,sí,1.5,1.0,1.0,1.07,,,,,,,,
+facebook,gancho_o_titulo,gratis,corta,5,sí,0.0,1.0,0.6,1.18,,,,,,,,
+facebook,gancho_o_titulo,minutos,corta,4,sí,0.0,1.0,0.5,1.17,,,,,,,,
+facebook,gancho_o_titulo,juegos,corta,4,sí,0.0,1.0,1.25,1.0,,,,,,,,
+facebook,gancho_o_titulo,3 juegos,corta,4,sí,0.0,1.0,1.25,1.0,,,,,,,,
+facebook,gancho_o_titulo,navidad,corta,4,sí,5.5,0.5,1.0,1.06,,,,,,,,
+facebook,gancho_o_titulo,regalo,corta,3,no,0.0,1.0,0.0,1.21,,,,,,,,
+instagram,gancho_o_titulo,3,corta,8,sí,49.5,21.5,2.62,3.64,0.88,0.5,,,,,,
+instagram,gancho_o_titulo,gratis,corta,5,sí,17.0,25.0,2.4,3.53,1.0,0.53,,,,,,
+instagram,gancho_o_titulo,minutos,corta,4,sí,67.0,12.0,3.75,3.17,1.0,0.56,,,,,,
+instagram,gancho_o_titulo,juegos,corta,4,sí,94.5,12.5,3.25,3.28,1.0,0.56,,,,,,
+instagram,gancho_o_titulo,3 juegos,corta,4,sí,94.5,12.5,3.25,3.28,1.0,0.56,,,,,,
+instagram,gancho_o_titulo,navidad,corta,4,sí,1.5,37.0,3.0,3.33,0.25,0.72,,,,,,
+instagram,gancho_o_titulo,regalo,corta,3,no,82.0,18.0,4.0,3.16,1.0,0.58,,,,,,
+tiktok,descripcion,pequejuega oficial,corta,16,no,248.0,,2.45,,7.31,,1.28,,1.19,,,
+tiktok,descripcion,oficial,corta,16,no,248.0,,2.45,,7.31,,1.28,,1.19,,,
+tiktok,descripcion,instagram,corta,16,no,248.0,,2.45,,7.31,,1.28,,1.19,,,
+tiktok,descripcion,pequejuega,corta,16,no,248.0,,2.45,,7.31,,1.28,,1.19,,,
+tiktok,descripcion,instagram pequejuega oficial,larga,16,no,248.0,,2.45,,7.31,,1.28,,1.19,,,
+tiktok,descripcion,instagram pequejuega,corta,16,no,248.0,,2.45,,7.31,,1.28,,1.19,,,
+tiktok,descripcion,escríbenos,corta,14,no,248.0,394.0,2.54,1.76,8.14,1.5,1.29,1.25,1.36,0.0,,
+tiktok,descripcion,gratis,corta,12,sí,227.5,281.5,2.76,1.49,9.5,0.75,1.47,0.72,1.42,0.5,,
+tiktok,descripcion,láminas gratis escríbenos lamina,larga,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,lamina por instagram pequejuega,larga,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,escríbenos lamina por instagram,larga,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,gratis escríbenos,corta,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,escríbenos lamina por instagram pequejuega,larga,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,escríbenos lamina,corta,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,lamina por instagram,larga,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,lamina por instagram pequejuega oficial,larga,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,gratis escríbenos lamina,larga,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,láminas gratis escríbenos,larga,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,láminas gratis,corta,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,lamina,corta,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,gratis escríbenos lamina por instagram,larga,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,láminas,corta,11,sí,223.0,264.0,2.7,1.88,9.18,3.2,1.45,0.92,1.0,1.6,,
+tiktok,descripcion,3,corta,6,sí,185.5,281.5,2.6,2.35,8.67,6.5,1.1,1.39,1.83,0.8,,
+tiktok,descripcion,nuestro,corta,5,sí,264.0,223.0,1.88,2.7,3.2,9.18,0.92,1.45,1.6,1.0,,
+tiktok,descripcion,enlace,corta,5,sí,264.0,223.0,1.88,2.7,3.2,9.18,0.92,1.45,1.6,1.0,,
+tiktok,descripcion,peque,corta,5,sí,202.0,432.0,2.15,2.58,3.8,8.91,1.2,1.32,1.6,1.0,,
+tiktok,descripcion,papel,corta,4,sí,413.0,243.5,3.09,2.23,13.5,5.25,1.45,1.22,4.25,0.17,,
+tiktok,descripcion,lado,corta,4,sí,202.0,332.0,1.67,2.7,1.25,9.33,0.6,1.51,0.5,1.42,,
+tiktok,descripcion,cuaderno,corta,4,sí,281.5,212.5,1.82,2.66,3.75,8.5,0.65,1.49,2.0,0.92,,
+tiktok,descripcion,cuéntanos,corta,3,no,264.0,232.0,2.09,2.53,5.0,7.85,0.87,1.38,0.67,1.31,,
+tiktok,descripcion,cuaderno mi primer,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,mandamos,corta,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,cuaderno mi primer libro,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,oficial y te mandamos,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,libro por instagram pequejuega,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,libro,corta,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,mandamos el enlace,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,pequejuega oficial y te mandamos,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,escríbenos libro por instagram pequejuega,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,nuestro cuaderno mi primer libro,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,nuestro cuaderno,corta,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,primer libro,corta,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,escríbenos libro,corta,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,nuestro cuaderno mi primer,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,escríbenos libro por instagram,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,navidad,corta,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,primer,corta,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,libro por instagram pequejuega oficial,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,descripcion,libro por instagram,larga,3,no,264.0,223.0,1.96,2.56,4.33,8.0,0.7,1.42,2.67,0.85,,
+tiktok,gancho_o_titulo,3,corta,9,sí,231.0,232.0,2.37,2.14,7.56,5.24,1.13,1.07,2.11,0.59,,
+tiktok,gancho_o_titulo,gratis,corta,8,sí,225.5,237.0,2.48,2.11,9.12,4.67,1.34,0.98,2.38,0.56,,
+tiktok,gancho_o_titulo,3 juegos gratis,larga,4,sí,230.0,231.5,2.66,2.14,10.5,5.23,1.55,1.01,3.0,0.77,,
+tiktok,gancho_o_titulo,juegos gratis,corta,4,sí,230.0,231.5,2.66,2.14,10.5,5.23,1.55,1.01,3.0,0.77,,
+tiktok,gancho_o_titulo,juegos,corta,4,sí,230.0,231.5,2.66,2.14,10.5,5.23,1.55,1.01,3.0,0.77,,
+tiktok,gancho_o_titulo,3 juegos,corta,4,sí,230.0,231.5,2.66,2.14,10.5,5.23,1.55,1.01,3.0,0.77,,
+tiktok,gancho_o_titulo,navidad,corta,4,sí,232.0,221.5,1.9,2.28,3.5,6.5,0.75,1.15,2.0,0.95,,
+tiktok,gancho_o_titulo,minutos,corta,3,no,254.0,231.0,2.23,2.22,3.33,6.39,0.6,1.16,0.0,1.26,,
+tiktok,gancho_o_titulo,regalo,corta,3,no,299.0,223.0,2.07,2.24,9.0,5.65,0.87,1.12,1.67,1.04,,
+tiktok,gancho_o_titulo,peque,corta,3,no,223.0,232.0,1.88,2.27,2.33,6.52,0.83,1.13,0.67,1.17,,
+tiktok,hashtags,#juegossinpantallas,corta,16,no,248.0,,2.45,,7.31,,1.28,,1.19,,,
+tiktok,hashtags,#ideasparapadres,corta,16,no,248.0,,2.45,,7.31,,1.28,,1.19,,,
+tiktok,hashtags,#crianza,corta,10,sí,209.5,281.5,2.42,2.49,5.8,9.83,1.34,1.18,0.0,3.17,,
+tiktok,hashtags,#manualidadesparaniños,corta,5,sí,232.0,299.0,2.62,2.37,8.2,6.91,1.46,1.2,2.8,0.45,,
+tiktok,hashtags,#juegosencasa,corta,5,sí,223.0,264.0,2.67,2.34,9.4,6.36,1.26,1.29,1.0,1.27,,
+tiktok,hashtags,#navidadconniños,corta,4,sí,281.5,212.5,2.36,2.47,9.5,6.58,1.08,1.35,3.25,0.5,,
+youtube,gancho_o_titulo,niños,corta,22,sí,186.0,270.0,12.86,14.43,1.23,3.29,,,31.73,65.14,70.97,82.93
+youtube,gancho_o_titulo,3,corta,18,sí,216.5,219.0,12.83,13.91,1.83,1.55,,,29.72,56.27,71.81,77.21
+youtube,gancho_o_titulo,juegos,corta,11,sí,233.0,210.5,12.82,13.5,2.09,1.5,,,31.82,44.67,71.24,75.46
+youtube,gancho_o_titulo,3 juegos,corta,11,sí,233.0,210.5,12.82,13.5,2.09,1.5,,,31.82,44.67,71.24,75.46
+youtube,gancho_o_titulo,juegos para niños,larga,7,sí,96.0,227.0,12.43,13.5,1.0,1.95,,,29.57,43.05,68.64,75.51
+youtube,gancho_o_titulo,3 juegos para niños,larga,7,sí,96.0,227.0,12.43,13.5,1.0,1.95,,,29.57,43.05,68.64,75.51
+youtube,gancho_o_titulo,años,corta,6,sí,128.0,221.0,10.0,14.09,1.83,1.7,,,21.0,44.7,55.1,78.75
+youtube,gancho_o_titulo,navidad,corta,5,sí,282.0,209.5,16.8,12.5,2.2,1.62,,,23.0,43.29,91.66,70.15
+youtube,gancho_o_titulo,casa,corta,4,sí,262.0,219.0,11.5,13.52,1.0,1.84,,,31.5,41.12,64.58,75.34
+youtube,gancho_o_titulo,2 a 5 años,larga,4,sí,195.0,219.0,9.25,13.88,2.25,1.64,,,23.0,42.48,51.05,77.5
+youtube,gancho_o_titulo,niños de 2,larga,4,sí,195.0,219.0,9.25,13.88,2.25,1.64,,,23.0,42.48,51.05,77.5
+youtube,gancho_o_titulo,2 a 5,larga,4,sí,195.0,219.0,9.25,13.88,2.25,1.64,,,23.0,42.48,51.05,77.5
+youtube,gancho_o_titulo,5,corta,4,sí,195.0,219.0,9.25,13.88,2.25,1.64,,,23.0,42.48,51.05,77.5
+youtube,gancho_o_titulo,2,corta,4,sí,195.0,219.0,9.25,13.88,2.25,1.64,,,23.0,42.48,51.05,77.5
+youtube,gancho_o_titulo,niños de 2 a 5,larga,4,sí,195.0,219.0,9.25,13.88,2.25,1.64,,,23.0,42.48,51.05,77.5
+youtube,gancho_o_titulo,5 años,corta,4,sí,195.0,219.0,9.25,13.88,2.25,1.64,,,23.0,42.48,51.05,77.5
+youtube,gancho_o_titulo,manualidad,corta,4,sí,368.0,200.0,20.0,12.16,2.5,1.6,,,141.25,23.56,110.57,67.98
+youtube,gancho_o_titulo,lluvia,corta,3,no,134.0,220.0,11.67,13.42,4.0,1.46,,,24.33,41.58,64.53,74.93
+youtube,gancho_o_titulo,fácil,corta,3,no,517.0,201.0,12.67,13.31,3.0,1.58,,,185.33,23.0,72.03,74.07
+youtube,gancho_o_titulo,manualidad fácil,corta,3,no,517.0,201.0,12.67,13.31,3.0,1.58,,,185.33,23.0,72.03,74.07
+youtube,gancho_o_titulo,papel,corta,3,no,96.0,220.0,12.0,13.38,2.67,1.62,,,104.0,32.38,67.3,74.61
+youtube,gancho_o_titulo,navidad para niños,larga,3,no,202.0,220.0,21.0,12.35,1.33,1.77,,,9.33,43.31,114.83,69.13
+youtube,gancho_o_titulo,calma,corta,3,no,233.0,201.0,12.33,13.35,0.33,1.88,,,23.33,41.69,69.8,74.32
+youtube,gancho_o_titulo,colorear,corta,3,no,202.0,226.0,21.0,12.35,0.67,1.85,,,9.0,43.35,115.3,69.07
+youtube,gancho_o_titulo,1,corta,3,no,170.0,227.0,16.33,12.88,1.0,1.81,,,14.0,42.77,93.27,71.62
+youtube,gancho_o_titulo,regalo,corta,3,no,96.0,227.0,11.0,13.5,1.0,1.81,,,12.33,42.96,60.63,75.38

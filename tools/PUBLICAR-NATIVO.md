@@ -34,3 +34,9 @@ Igual que hasta ahora (documento de estado → "TIKTOK" y claude/sesion-7dic.md)
 
 ## 5. Después
 - Medir a las 48 h y 7 días en Meta Business Suite → Insights → Contenido y YouTube Studio, y comparar con los reels del mismo tipo publicados por Metricool (n ≥ 4 por tipo antes de concluir).
+
+## 6. Lecciones de la ejecución del 15-dic (27 programaciones, sin errores de fecha)
+- **Meta**: la fecha se puede ESCRIBIR (triple clic en la fecha, ctrl+a, `25/12/2026`, Tab) y la hora también (clic en horas → `16`, clic en minutos → `00`); los minutos NO vienen siempre en 00. El texto completo se escribe de una vez, con un espacio al final (cierra las sugerencias). Tras el 2.º "Siguiente" el botón de abajo pasa a ser "Compartir" en el mismo sitio: no volver a pulsarlo hasta elegir "Programar" arriba. Cerrar el aviso "Se ha programado el reel" antes de abrir el siguiente.
+- **YouTube**: en la descripción NO escribir delante del texto por defecto (el último hashtag o la primera palabra se mezclan): ctrl+a, Supr y escribir todo, incluido el texto fijo del canal. La fecha se escribe en el calendario (`25 dic 2026` + Enter). Comprobar la hora: una vez se quedó en 0:00. Puede salir "Aún estamos comprobando tu contenido" → "Entendido" y entonces sí se programa.
+- **TikTok**: el calendario llega a 30 días. La lista de Publicaciones puede tardar unos segundos en mostrar el último programado: recargar antes de repetir (evita duplicados).
+- Medición: `python3 tools/analisis-nativo.py AAAA-MM-DD` cruza palabras × rendimiento desde `data/nativo-AAAA-MM-DD-videos.csv`.
