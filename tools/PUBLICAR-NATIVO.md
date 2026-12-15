@@ -1,0 +1,29 @@
+# Publicar sin Metricool (Instagram + Facebook + YouTube) desde el Chrome de Jorge
+
+Decisión de Jorge (15-dic-2026): probar con 1 reel y pasar todos a publicación nativa. Primera prueba: reel del 24-dic (Trazos), programado el 15-dic. Metricool deja de usarse para publicar (sus 20/mes no limitan). TikTok sigue igual (TikTok Studio).
+
+## 1. Instagram + Facebook — Meta Business Suite
+1. Abrir `https://business.facebook.com/latest/reels_composer?asset_id=1403321696203780&business_id=1113812634837147`. Cerrar el aviso "Administrador de anuncios" (botón Cerrar) antes de nada: tapa los botones.
+2. "Publicar en" ya trae **Peque Juega y pequejuega.oficial** (FB + IG). No tocar.
+3. Subir el vídeo SIN abrir el selector de archivos:
+   - Antes de pulsar "Añadir vídeo", ejecutar en la página:
+     ```js
+     const oc=HTMLInputElement.prototype.click; HTMLInputElement.prototype.click=function(){ if(this.type==='file'){ this.setAttribute('aria-label','subida-video'); this.style.cssText='display:block;position:fixed;top:0;left:0;z-index:99999'; if(!this.isConnected) document.body.appendChild(this); window.__fi=this; return;} return oc.call(this)};
+     ```
+   - Pulsar "Añadir vídeo" → aparece el input `subida-video` → `file_upload` con `reels/AAAA-MM-DD-tema.mp4` (máx. 3,8 MB).
+4. Texto: clic en el cuadro, escribir el texto de Instagram (mismo bloque que en Metricool: `texto-libro.js <clave> <cta> ig`). Hashtags uno a uno con Escape tras cada uno; al final, clic fuera para cerrar sugerencias.
+5. Siguiente → (Editar) Siguiente → en "Opciones de programación" elegir **Programar** (¡NO pulsar "Compartir" abajo: publica al momento!).
+6. Fecha: clic en la fecha de Facebook → día en el calendario. Hora: clic en las HORAS y escribir solo "10" (los minutos ya son 00; si se escribe "1000" se queda en 00). Repetir para Instagram. Zona Europe/Vienna = hora de Madrid.
+7. Comprobar las dos filas con zoom y pulsar **Programar** → aviso "Se ha programado el reel".
+
+## 2. YouTube — YouTube Studio
+1. Abrir `https://studio.youtube.com/channel/UC6-jpTvC-F6GhxGQD021jIg/videos/upload?d=ud` → `find` "file input" (ya existe, oculto) → `file_upload`.
+2. **NUNCA pulsar Escape en este diálogo**: lo cierra y guarda el vídeo como borrador (se recupera en Contenido → Shorts → "Editar borrador").
+3. Título: clic en el título (por `ref`, no por coordenadas), ctrl+a, Supr, escribir "… #shorts" (≤ 100 caracteres).
+4. Descripción: clic por `ref`, ctrl+Home, escribir el texto del reel + línea en blanco (la descripción por defecto del canal, con el aviso de afiliados, queda debajo).
+5. Audiencia: **"No, no está creado para niños"** (comprobar `checked`).
+6. Siguiente ×3 → Visibilidad → desplegar **Programar** → fecha en el calendario (columnas L M X J V S D; comprobar el texto del campo después) → hora escribiendo "10:00" y clic fuera → Zona horaria "Hora local (GMT +0100)" → **Programar** → aviso "Se ha programado la publicación del vídeo".
+
+## 3. Después
+- Apuntar en `tools/publicacion-nativa.json` (fecha, hora, archivo, redes, id de YouTube) y en el documento de estado.
+- Medir a las 48 h y 7 días en Meta Business Suite → Insights → Contenido y YouTube Studio, y comparar con los reels del mismo tipo publicados por Metricool (n ≥ 4 por tipo antes de concluir).
