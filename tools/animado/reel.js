@@ -86,6 +86,7 @@ const run = (cmd, args, stdin) => new Promise((res, rej) => { const p = spawn(cm
       console.log(n + ' dibujos →', out); return;
     }
     const ficha = JSON.parse(fs.readFileSync(args[0], 'utf8')); validar(ficha);
+    const { musica } = require('./musica-estilo.js').asignar(args[0], !args.includes('--fotos'));   // estilo según lo que enseña el reel
     const pg = await abrir(b);
     const info = await pg.evaluate(([f, ic, lb]) => window.montar(f, ic, lb), [ficha, iconos(ficha), ficha.libro ? LIBROS[ficha.libro] : ficha.afiliado ? { categoria: CATEGORIAS[ficha.afiliado][0] } : null]);
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'reel-'));
@@ -110,18 +111,18 @@ const run = (cmd, args, stdin) => new Promise((res, rej) => { const p = spawn(cm
     const lista = path.join(tmp, 'lista.txt'); fs.writeFileSync(lista, partes.map(f => `file '${f}'`).join('\n'));
     const mudo = path.join(tmp, 'mudo.mp4'), wav = path.join(tmp, 'm.wav');
     await run('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, '-c', 'copy', mudo]);
-    // Música original: semilla ≡ 2 (mód 3) → 120 pulsos/min, los cortes caen a compás
+    // Música original: el estilo lo da musica-estilo.js y la semilla cambia la melodía; todos los compases duran 1 o 2 s, los cortes caen a compás
     const semilla = ficha.semilla || 2 + 3 * (Math.abs([...ficha.slug].reduce((a, c) => a * 31 + c.charCodeAt(0) | 0, 7)) % 40);
     let audio = wav;
-    try { await run('python3', [path.join(REPO, 'tools', 'musica.py'), wav, String(semilla), String(info.total)]); }
+    try { await run('python3', [path.join(REPO, 'tools', 'musica.py'), wav, String(semilla), String(info.total), musica]); }
     catch (e) {   // sin numpy/scipy: usa una de las pistas originales ya guardadas en music/
       audio = path.join(REPO, 'music', `pista-0${1 + semilla % 5}.m4a`);
       console.error('AVISO: tools/musica.py falló (' + e.message + '). Se usa ' + path.basename(audio) + '.');
     }
     const out = args[1] || path.join(REPO, 'reels', `${ficha.fecha}-${ficha.slug}.mp4`);
     const parcial = out.replace(/\.mp4$/, '.parcial.mp4');
-    await run('ffmpeg', ['-v', 'error', '-y', '-i', mudo, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', `volume=0.35,afade=t=out:st=${info.total - 1}:d=1`, '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', '-t', String(info.total), parcial]);
+    await run('ffmpeg', ['-v', 'error', '-y', '-i', mudo, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', `${audio === wav ? '' : 'volume=0.35,'}afade=t=out:st=${info.total - 1}:d=1`, '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', '-t', String(info.total), parcial]);
     fs.renameSync(parcial, out);
-    console.log(`${out}  (${info.total} s, música semilla ${semilla})`);
+    console.log(`${out}  (${info.total} s, música ${musica}, semilla ${semilla})`);
   } finally { await b.close(); }
 })().catch(e => { console.error(e.message); process.exit(1); });

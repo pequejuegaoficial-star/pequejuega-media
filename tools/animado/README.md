@@ -1,7 +1,7 @@
 # Reels animados de Peque Juega
 > **Antes de nada lee `GUIA-REELS.md`** (reglas de contenido, estilo, orden, rotación aleatoria de libros y prueba A/B del cierre; manda sobre este README).
 
-Cada reel sale de una **ficha** (JSON) con los textos y el nombre de un dibujo por escena. El motor pone el movimiento, la música original (tools/musica.py, a 120 pulsos/min para que los cortes caigan a compás) y guarda el vídeo en `reels/`.
+Cada reel sale de una **ficha** (JSON) con los textos y el nombre de un dibujo por escena. El motor pone el movimiento, la música original (tools/musica.py: 8 estilos, ver «Música») con los cortes a compás y guarda el vídeo en `reels/`.
 
 ```
 node tools/animado/reel.js tools/animado/fichas/AAAA-MM-DD-tema.json --fotos tira.jpg   # revisar antes de renderizar
@@ -27,7 +27,7 @@ Para comprobar la página de enlaces sin internet: `node tools/comprobar-pagina.
 - **Retención (desde el 23-nov-2026, obligatorio)**: poner en la ficha `"ganchoSinEntrada": true` (titular, resaltado y dibujo del gancho ya completos y en movimiento en el fotograma 0; el sub entra a 0,9 s y el titular late a 1,8 s) y `"ritmoRapido": true` (en las ideas la línea de apoyo entra a 1,6 s y el número late 1 s antes del corte: ningún tramo de más de 1,5 s sin cambio). Comprobar con `--fotos` que la primera foto ya tiene el titular.
 - Si `boton` pasa de 40 caracteres (p. ej. "Comenta LAMINA 👇 y te mando 4 láminas gratis"), la píldora se dibuja más pequeña para que no se salga.
 - `gancho_tipo` (desde dic-2026): tipo de gancho psicológico que se prueba (lista y reglas en `embudo/GANCHOS.md`). El motor no lo usa; sirve para medir. En reels que no son de venta, "GRATIS" va en la `etiqueta`.
-- `fondo` (color) y `dur` (segundos) son opcionales en cualquier escena. `semilla` fija la música (usar 2, 5, 8, 11… para 120 pulsos/min).
+- `fondo` (color) y `dur` (segundos) son opcionales en cualquier escena. `semilla` cambia la melodía y `musica` fija el estilo (normalmente no se pone: lo elige el motor, ver «Música»).
 
 ## Reels de venta de un libro (desde el 8-dic-2026)
 Para que se reconozca el libro y se sepa dónde comprarlo. En la ficha:
@@ -47,6 +47,21 @@ Para que se reconozca el libro y se sepa dónde comprarlo. En la ficha:
 - NUNCA "busca en Amazon" en afiliados: una compra sin nuestro enlace no da comisión.
 - Descripción: `node tools/animado/texto-libro.js LETRAS perfil|palabra [ig|tiktok]` (+ "Publi" al principio, como siempre). En TikTok no hay enlace en el perfil: el texto manda a Instagram.
 - Ejemplos: `fichas/prueba-letras-perfil.json` y `fichas/prueba-letras-palabra.json`.
+
+## Música (desde el 16-dic-2026)
+Jorge: música distinta y cruzada con lo que enseña el reel. `tools/musica.py` la sintetiza entera (original, sin muestras de terceros) en 8 estilos, todos a −18 LUFS y con compases de 1 o 2 s.
+| Tema del reel | Estilos |
+|---|---|
+| Calma, dormir, cuentos | piano, caja (de música) |
+| Navidad, Reyes | festiva, caja |
+| Cocina | marimba, palmas |
+| Movimiento y juegos | palmas, ukelele, marimba |
+| Recortar, papel, manualidades | pizzicato, marimba, ukelele |
+| Trazos, letras, números | lofi, pizzicato, piano |
+| Colorear, pintar | ukelele, lofi, marimba |
+- Lo elige `musica-estilo.js` al renderizar y lo apunta en la ficha (`"musica"`): dentro del tema, el estilo que lleva más tiempo sin salir y nunca el del reel anterior. Hacer commit de la ficha.
+- Ver qué saldría sin apuntar: `node tools/animado/musica-estilo.js <ficha> --prueba`.
+- Cambiar solo la música de un reel ya renderizado: `node tools/animado/cambiar-musica.js <ficha> <entrada.mp4> <salida.mp4>` (no recodifica el vídeo).
 
 ## Dibujos
 - **Estilo (Jorge, 8-dic-2026): fondo de un color liso y lo de delante colorido.** Nada de dibujos casi blancos o del mismo tono que el fondo: rellenos vivos, sombra oscura desplazada y contorno grueso. Los iconos `icono:` salen sobre un círculo de color vivo distinto del fondo, con sombra, y sus piezas rellenas de un tono suave que combina (tabla RELLENO en pagina.html). Color sí, pero sin saturar: pasteles vivos, nunca neón; el relleno contrasta con el círculo (p. ej. camión azul en círculo naranja).

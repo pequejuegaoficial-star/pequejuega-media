@@ -4,7 +4,7 @@ Versión del 8-dic-2026, aprobada por Jorge en el chat del 8-dic. La sigue la ta
 
 ## 1. Reglas de siempre (no cambian)
 - Para PADRES, nunca para niños. YouTube madeForKids = false. Sin caras de niños reales. Sin cifras ni datos inventados. Sin precios ni "€" en pantalla.
-- Español neutro (lista de vocabulario del documento de estado). Música original del motor.
+- Español neutro (lista de vocabulario del documento de estado). Música original del motor, de un estilo distinto según lo que enseña el reel (Jorge, 16-dic): la elige sola `musica-estilo.js`; no repetir el estilo del reel anterior.
 - Retención: `"ganchoSinEntrada": true` y `"ritmoRapido": true`; titular del gancho visible en el fotograma 0, máx. 7 palabras, 2–3 palabras resaltadas; un cambio visual cada 1,5 s como máximo; 16–20 s (23 s los de libro con escena de páginas).
 - Gancho + 3 ideas + cierre. `gancho_tipo` según el calendario del test de ganchos.
 - Revisión obligatoria con `--fotos` antes de renderizar, mirando la tira.
