@@ -109,20 +109,14 @@ const run = (cmd, args, stdin) => new Promise((res, rej) => { const p = spawn(cm
       fs.renameSync(parcial, fin); partes.push(fin);
     }
     const lista = path.join(tmp, 'lista.txt'); fs.writeFileSync(lista, partes.map(f => `file '${f}'`).join('\n'));
-    const mudo = path.join(tmp, 'mudo.mp4'), wav = path.join(tmp, 'm.wav');
+    const mudo = path.join(tmp, 'mudo.mp4');
     await run('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, '-c', 'copy', mudo]);
-    // Música original: el estilo lo da musica-estilo.js y la semilla cambia la melodía; todos los compases duran 1 o 2 s, los cortes caen a compás
-    const semilla = ficha.semilla || 2 + 3 * (Math.abs([...ficha.slug].reduce((a, c) => a * 31 + c.charCodeAt(0) | 0, 7)) % 40);
-    let audio = wav;
-    try { await run('python3', [path.join(REPO, 'tools', 'musica.py'), wav, String(semilla), String(info.total), musica]); }
-    catch (e) {   // sin numpy/scipy: usa una de las pistas originales ya guardadas en music/
-      audio = path.join(REPO, 'music', `pista-0${1 + semilla % 5}.m4a`);
-      console.error('AVISO: tools/musica.py falló (' + e.message + '). Se usa ' + path.basename(audio) + '.');
-    }
+    // Música original grabada en music/ (la elige musica-estilo.js; compases de 2 s: los cortes caen a tiempo)
+    const audio = require('./musica-estilo.js').pista(musica);
     const out = args[1] || path.join(REPO, 'reels', `${ficha.fecha}-${ficha.slug}.mp4`);
     const parcial = out.replace(/\.mp4$/, '.parcial.mp4');
-    await run('ffmpeg', ['-v', 'error', '-y', '-i', mudo, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', `${audio === wav ? '' : 'volume=0.35,'}afade=t=out:st=${info.total - 1}:d=1`, '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', '-t', String(info.total), parcial]);
+    await run('ffmpeg', ['-v', 'error', '-y', '-i', mudo, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', `afade=t=out:st=${info.total - 1}:d=1`, '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', '-t', String(info.total), parcial]);
     fs.renameSync(parcial, out);
-    console.log(`${out}  (${info.total} s, música ${musica}, semilla ${semilla})`);
+    console.log(`${out}  (${info.total} s, música ${musica})`);
   } finally { await b.close(); }
 })().catch(e => { console.error(e.message); process.exit(1); });

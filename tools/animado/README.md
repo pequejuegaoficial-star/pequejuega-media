@@ -1,7 +1,7 @@
 # Reels animados de Peque Juega
 > **Antes de nada lee `GUIA-REELS.md`** (reglas de contenido, estilo, orden, rotación aleatoria de libros y prueba A/B del cierre; manda sobre este README).
 
-Cada reel sale de una **ficha** (JSON) con los textos y el nombre de un dibujo por escena. El motor pone el movimiento, la música original (tools/musica.py: 8 estilos, ver «Música») con los cortes a compás y guarda el vídeo en `reels/`.
+Cada reel sale de una **ficha** (JSON) con los textos y el nombre de un dibujo por escena. El motor pone el movimiento, la música original (6 estilos, ver «Música») con los cortes a compás y guarda el vídeo en `reels/`.
 
 ```
 node tools/animado/reel.js tools/animado/fichas/AAAA-MM-DD-tema.json --fotos tira.jpg   # revisar antes de renderizar
@@ -10,7 +10,7 @@ node tools/animado/reel.js --catalogo                                           
 ```
 Si `require('playwright')` falla: `export NODE_PATH=$(npm root -g)`.
 
-No depende de nada instalado aparte de Playwright y ffmpeg: la fuente Poppins va en `fuentes/` (licencia OFL) y, si `tools/musica.py` falla por falta de numpy/scipy, el motor usa una pista de `music/` y lo avisa.
+No depende de nada instalado aparte de Playwright y ffmpeg: la fuente Poppins va en `fuentes/` (licencia OFL) y la música en `music/`.
 
 Para comprobar la página de enlaces sin internet: `node tools/comprobar-pagina.js ig` (lista cada producto con su botón y su enlace, y falla si un enlace no lleva a amazon.es con el tag de la red). GitHub Pages no es accesible desde las sesiones en la nube y la página se dibuja con JavaScript, así que esta es la forma de verificarla.
 
@@ -27,7 +27,7 @@ Para comprobar la página de enlaces sin internet: `node tools/comprobar-pagina.
 - **Retención (desde el 23-nov-2026, obligatorio)**: poner en la ficha `"ganchoSinEntrada": true` (titular, resaltado y dibujo del gancho ya completos y en movimiento en el fotograma 0; el sub entra a 0,9 s y el titular late a 1,8 s) y `"ritmoRapido": true` (en las ideas la línea de apoyo entra a 1,6 s y el número late 1 s antes del corte: ningún tramo de más de 1,5 s sin cambio). Comprobar con `--fotos` que la primera foto ya tiene el titular.
 - Si `boton` pasa de 40 caracteres (p. ej. "Comenta LAMINA 👇 y te mando 4 láminas gratis"), la píldora se dibuja más pequeña para que no se salga.
 - `gancho_tipo` (desde dic-2026): tipo de gancho psicológico que se prueba (lista y reglas en `embudo/GANCHOS.md`). El motor no lo usa; sirve para medir. En reels que no son de venta, "GRATIS" va en la `etiqueta`.
-- `fondo` (color) y `dur` (segundos) son opcionales en cualquier escena. `semilla` cambia la melodía y `musica` fija el estilo (normalmente no se pone: lo elige el motor, ver «Música»).
+- `fondo` (color) y `dur` (segundos) son opcionales en cualquier escena. `musica` fija la pista (normalmente no se pone: la elige el motor, ver «Música»); `semilla` ya no se usa.
 
 ## Reels de venta de un libro (desde el 8-dic-2026)
 Para que se reconozca el libro y se sepa dónde comprarlo. En la ficha:
@@ -49,19 +49,21 @@ Para que se reconozca el libro y se sepa dónde comprarlo. En la ficha:
 - Ejemplos: `fichas/prueba-letras-perfil.json` y `fichas/prueba-letras-palabra.json`.
 
 ## Música (desde el 16-dic-2026)
-Jorge: música distinta y cruzada con lo que enseña el reel. `tools/musica.py` la sintetiza entera (original, sin muestras de terceros) en 8 estilos, todos a −18 LUFS y con compases de 1 o 2 s.
+Jorge: música distinta y cruzada con lo que enseña el reel. 36 pistas propias de 30 s en `music/` (6 estilos × 6), a −18 LUFS y con compases de 2 s. Melodías propias (`tools/musica.py`) tocadas con MuseScore_General, un banco de instrumentos grabados libre (MIT/CC0, sin atribución).
 | Tema del reel | Estilos |
 |---|---|
-| Calma, dormir, cuentos | piano, caja (de música) |
-| Navidad, Reyes | festiva, caja |
-| Cocina | marimba, palmas |
-| Movimiento y juegos | palmas, ukelele, marimba |
-| Recortar, papel, manualidades | pizzicato, marimba, ukelele |
-| Trazos, letras, números | lofi, pizzicato, piano |
-| Colorear, pintar | ukelele, lofi, marimba |
-- Lo elige `musica-estilo.js` al renderizar y lo apunta en la ficha (`"musica"`): dentro del tema, el estilo que lleva más tiempo sin salir y nunca el del reel anterior. Hacer commit de la ficha.
+| Calma, dormir, cuentos | piano, lofi |
+| Navidad, Reyes | piano, guitarra, ukelele |
+| Cocina | bossa, marimba |
+| Movimiento y juegos | marimba, ukelele, bossa |
+| Recortar, papel, manualidades | marimba, guitarra, ukelele |
+| Trazos, letras, números | lofi, piano, guitarra |
+| Colorear, pintar | ukelele, lofi, bossa |
+- DESCARTADOS por Jorge (16-dic, «muy artificiales»): palmas, pizzicato, caja de música y festiva. No usarlos.
+- La elige `musica-estilo.js` al renderizar y la apunta en la ficha (`"musica": "marimba-2"`): dentro del tema, el estilo que lleva más tiempo sin salir y nunca el del reel anterior. Hacer commit de la ficha.
 - Ver qué saldría sin apuntar: `node tools/animado/musica-estilo.js <ficha> --prueba`.
-- Cambiar solo la música de un reel ya renderizado: `node tools/animado/cambiar-musica.js <ficha> <entrada.mp4> <salida.mp4>` (no recodifica el vídeo).
+- Cambiar solo la música de un reel ya renderizado: `node tools/animado/cambiar-musica.js <ficha> <entrada.mp4> <salida.mp4>`.
+- Las pistas ya están hechas: para un reel NO hace falta instalar nada. Para componer más, ver la cabecera de `tools/musica.py`.
 
 ## Dibujos
 - **Estilo (Jorge, 8-dic-2026): fondo de un color liso y lo de delante colorido.** Nada de dibujos casi blancos o del mismo tono que el fondo: rellenos vivos, sombra oscura desplazada y contorno grueso. Los iconos `icono:` salen sobre un círculo de color vivo distinto del fondo, con sombra, y sus piezas rellenas de un tono suave que combina (tabla RELLENO en pagina.html). Color sí, pero sin saturar: pasteles vivos, nunca neón; el relleno contrasta con el círculo (p. ej. camión azul en círculo naranja).
