@@ -1,0 +1,49 @@
+{
+  "musica": "ukelele-3",
+ "fecha": "2027-01-05",
+ "slug": "nevera-antes-de-reyes",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "libro": "50",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "DIBUJOS PARA COLOREAR",
+   "titulo": "*15 minutos* pintando antes de Reyes",
+   "sub": "Un dibujo grande para esta tarde",
+   "dibujo": "portada:50"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un dibujo grande de trazo grueso",
+   "dibujo": "portada:50",
+   "sub": "Fácil de colorear sin salirse mucho"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Crayones gruesos, fáciles de agarrar",
+   "dibujo": "cera",
+   "sub": "Con la mano entera, sin prisa"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Y a la nevera cuando lo termine",
+   "dibujo": "nevera",
+   "sub": "Que lo vean los Reyes al llegar"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: ¡Para colgar en la nevera!",
+   "dibujo": "portada:50",
+   "boton": "Comenta LIBRO 👇 y te lo mando"
+  }
+ ]
+}

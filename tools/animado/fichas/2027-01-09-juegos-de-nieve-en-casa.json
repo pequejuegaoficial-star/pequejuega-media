@@ -1,0 +1,43 @@
+{
+  "musica": "marimba-3",
+ "fecha": "2027-01-09",
+ "slug": "juegos-de-nieve-en-casa",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · FIN DE SEMANA",
+   "titulo": "*3 juegos* de nieve dentro de casa",
+   "sub": "Sin frío y sin pantallas",
+   "dibujo": "copo-nieve"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Guerra de bolas de papel blanco",
+   "dibujo": "bolas-papel",
+   "sub": "Arrugan, lanzan y vuelven a juntar"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Un muñeco de nieve con vasos",
+   "dibujo": "muneco-nieve",
+   "sub": "Apilar sin que se caiga"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Copos de papel recortados",
+   "dibujo": "tijeras",
+   "sub": "Dobla, recorta juntos y abre"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para este fin de semana",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

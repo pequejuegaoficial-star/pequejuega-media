@@ -1,0 +1,43 @@
+{
+  "musica": "guitarra-2",
+ "fecha": "2027-01-06",
+ "slug": "cajas-de-los-regalos",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "curiosidad",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · DÍA DE REYES",
+   "titulo": "¿Qué hacer con *las cajas* de regalos?",
+   "sub": "3 juegos antes de reciclarlas",
+   "dibujo": "caja"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un túnel con 3 cajas abiertas",
+   "dibujo": "tunel",
+   "sub": "Para gatear y pasar la pelota"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Un carrito de cartón para empujar",
+   "dibujo": "coche",
+   "sub": "Ruedas pintadas con marcadores"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Una casita para sus muñecos",
+   "dibujo": "casa-carton",
+   "sub": "Ventanas recortadas por ti"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para esta tarde",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

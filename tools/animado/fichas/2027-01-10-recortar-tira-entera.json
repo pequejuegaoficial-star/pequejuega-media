@@ -1,0 +1,48 @@
+{
+  "musica": "ukelele-4",
+ "fecha": "2027-01-10",
+ "slug": "recortar-tira-entera",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "pregunta reto",
+ "libro": "recortar",
+ "cta": "amazon",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "APRENDER A RECORTAR",
+   "titulo": "*¿Recorta una tira* entera sin parar?",
+   "sub": "Pruébalo hoy en casa",
+   "dibujo": "portada:recortar"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Fichas de recortar, de fácil a difícil",
+   "dibujo": "portada:recortar",
+   "sub": "Primero rectas, luego curvas"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Tijeras de punta redonda",
+   "dibujo": "tijeras",
+   "sub": "Siempre contigo al lado"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Pega lo recortado y cuéntalo",
+   "dibujo": "pegamento",
+   "sub": "Cada trocito tiene su sitio"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Aprendo a recortar",
+   "dibujo": "portada:recortar"
+  }
+ ]
+}

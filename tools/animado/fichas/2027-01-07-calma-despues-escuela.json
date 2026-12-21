@@ -1,0 +1,43 @@
+{
+  "musica": "lofi-2",
+ "fecha": "2027-01-07",
+ "slug": "calma-despues-escuela",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · VUELTA A LA RUTINA",
+   "titulo": "*10 minutos* de calma tras la escuela",
+   "sub": "3 juegos tranquilos en casa",
+   "dibujo": "pluma"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Soplar una pluma sin que caiga",
+   "dibujo": "pluma",
+   "sub": "Despacio, por turnos"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Un cuento corto con la luz baja",
+   "dibujo": "linterna",
+   "sub": "Tú lees, tu peque ilumina"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Dibujar cómo fue su día",
+   "dibujo": "dibujo-dia",
+   "sub": "Y que te lo cuente"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para la primera semana",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

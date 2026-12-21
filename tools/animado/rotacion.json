@@ -1,6 +1,8 @@
 {
  "bolsa": [
-  "50"
+  "50",
+  "trazos",
+  "100"
  ],
  "historial": [
   {
@@ -180,6 +182,33 @@
    "portada": "portada:100",
    "titulo": "Mi primer libro para colorear",
    "busqueda": "Mi primer libro para colorear Peque Juega"
+  },
+  {
+   "fecha": "2027-01-05",
+   "tipo": "libro",
+   "clave": "50",
+   "cta": "libro",
+   "cta_tocaba": "amazon",
+   "portada": "portada:50",
+   "titulo": "¡Para colgar en la nevera!",
+   "busqueda": "Peque Juega para colgar en la nevera"
+  },
+  {
+   "fecha": "2027-01-08",
+   "tipo": "afiliado",
+   "clave": "ORDEN",
+   "cta": "perfil",
+   "cta_tocaba": "palabra"
+  },
+  {
+   "fecha": "2027-01-10",
+   "tipo": "libro",
+   "clave": "recortar",
+   "cta": "amazon",
+   "cta_tocaba": "amazon",
+   "portada": "portada:recortar",
+   "titulo": "Aprendo a recortar",
+   "busqueda": "Peque Juega recortar"
   }
  ]
 }

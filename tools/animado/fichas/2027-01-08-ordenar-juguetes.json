@@ -1,0 +1,45 @@
+{
+  "musica": "piano-3",
+ "fecha": "2027-01-08",
+ "slug": "ordenar-juguetes",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "contrario",
+ "afiliado": "ORDEN",
+ "cta": "perfil",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "PUBLICIDAD",
+   "titulo": "*No saques* todos los juguetes nuevos",
+   "sub": "Ideas para ordenar después de Reyes",
+   "dibujo": "cajas-tela"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Cajas de tela, una por tipo",
+   "dibujo": "cajas-tela",
+   "sub": "Bloques, autos, muñecos: cada uno en la suya"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Un organizador con ruedas a su altura",
+   "dibujo": "organizador-ruedas",
+   "sub": "Así ayuda a guardar al terminar"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Cambia los juguetes cada semana",
+   "dibujo": "icono:calendar",
+   "sub": "Lo guardado vuelve a parecer nuevo"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Los organizadores, con enlace en nuestro perfil",
+   "dibujo": "icono:box"
+  }
+ ]
+}
