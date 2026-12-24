@@ -419,10 +419,13 @@
     "aviso_tiktok": "Contenido de marca",
     "redes": {
       "meta": "programado",
-      "youtube": "pendiente",
+      "youtube": "programado",
       "tiktok": "pendiente"
     },
-    "lote": "2026-12-21"
+    "lote": "2026-12-21",
+    "ids": {
+      "youtube_id": "ZEfrWYxbZO8"
+    }
   },
   {
     "fecha": "2027-01-09",
