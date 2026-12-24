@@ -112,6 +112,7 @@ const PRODUCTOS = [
   { clave: 'NAVIDAD', id: 'libro-navidad', titulo: 'Mi primer libro de Navidad: colorear, recortar y pegar', sub: '50 actividades por una sola cara · 2–5 años', isbn: null, asin: 'B0HRXCPXFQ', com: 'B0HRXCPXFQ', propio: true, img: 'img/libro-navidad.jpg', corto: 'Navidad: colorear, recortar y pegar', edad: '2–5 años' },
   { clave: 'REYES', id: 'libro-reyes', titulo: 'Mi primer libro de los Reyes Magos: colorear, recortar y pegar', sub: '50 actividades por una sola cara: coronas, adornos y carta a los Reyes · 2–5 años', isbn: '9798148797470', asin: 'B0HV22JJF2', com: 'B0HV22JJF2', propio: true, img: 'img/libro-reyes.jpg', corto: 'Reyes Magos: colorear, recortar y pegar', edad: '2–5 años' },
   { clave: 'TRAZOS', id: 'libro-trazos', titulo: 'Mis primeros trazos: libro de grafomotricidad', sub: '100 fichas de lo más fácil a lo más difícil: líneas, curvas, números y vocales · 2–4 años', isbn: '9798145707212', asin: 'B0HTXBGB28', com: 'B0HTXBGB28', propio: true, img: 'img/libro-trazos.jpg', corto: 'Mis primeros trazos', edad: '2–4 años' },
+  { clave: 'NUMEROS', id: 'libro-numeros', titulo: 'Mis primeros números: contar, escribir y colorear', sub: '100 fichas en 3 niveles: del 0 al 20, con punto de salida y flecha · 3–5 años', isbn: '9798156354641', asin: 'B0HXLXKKLF', com: 'B0HXLXKKLF', propio: true, img: 'img/libro-numeros.jpg', corto: 'Mis primeros números', edad: '3–5 años', desde: '2026-12-28' },
   { clave: 'TIJERAS', id: 'libro-recortar', titulo: 'Aprendo a recortar: libro para recortar y pegar', sub: '50 láminas por una sola cara: flecos, curvas, formas y figuras · 3–4 años', isbn: '9798148795964', asin: 'B0HTX52PN6', com: 'B0HTX52PN6', propio: true, img: 'img/libro-recortar.jpg', corto: 'Aprendo a recortar', edad: '3–4 años' },
   { clave: 'ENGLISH', id: 'libro-navidad-en', titulo: 'My First Christmas Book: Color, Cut and Paste', sub: 'Edición en inglés · Amazon.com (EE. UU.) · 2–5 años', isbn: '9798143668072', asin: 'B0HS2VGD5J', tienda: 'com', propio: true, img: 'img/libro-navidad-en.jpg', corto: 'My First Christmas Book (inglés)', edad: '2–5 años · English' },
   { clave: 'LAMINA', id: 'laminas', titulo: 'Láminas gratis para colorear', corto: 'Láminas gratis para imprimir', sub: '4 láminas de nuestros cuadernos en PDF', descarga: 'laminas/laminas-gratis-peque-juega.pdf', img: 'img/laminas.jpg', edad: 'Gratis', propio: true },
@@ -154,6 +155,8 @@ const ICONOS = {"abc": "<path d=\"M3 16v-6a2 2 0 1 1 4 0v6\" /> <path d=\"M3 13h
 
 const red = (new URLSearchParams(location.search).get('r') || 'web').toLowerCase();
 const tag = TAG_POR_RED[red] || TAG_POR_RED.web;
+// libro con `desde`: hasta esa fecha sale como "Muy pronto en Amazon" (sin enlace); después, con su enlace
+for (const p of PRODUCTOS) if (p.desde && Date.now() < Date.parse(p.desde)) { p.asin = null; p.com = null; }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const svg = n => `<svg class="t" viewBox="0 0 24 24" aria-hidden="true">${ICONOS[n] || ICONOS.gift}</svg>`;
 const FONDOS = ['var(--sky)', 'var(--leaf)', 'var(--rose)', 'var(--lila)'];

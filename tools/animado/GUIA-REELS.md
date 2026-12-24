@@ -26,11 +26,17 @@ Versión del 8-dic-2026, aprobada por Jorge en el chat del 8-dic. La sigue la ta
 - Funciona como una bolsa barajada: salen todos los libros publicados antes de repetir ninguno.
   - Respeta la temporada: Navidad hasta el 21-dic y Reyes del 1-dic al 5-ene.
   - Un libro de temporada a 10 días o menos de acabar sale antes que el resto.
-- Libros: `100`, `50`, `navidad`, `trazos`, `recortar`, `reyes` (datos en `libros.json`). Para añadir uno nuevo:
+- Libros: `100`, `50`, `navidad`, `trazos`, `recortar`, `reyes`, `numeros` (datos en `libros.json`). `letras` tiene ya portada y páginas; falta su alta en `libros.json` cuando tenga ASIN. Para añadir uno nuevo:
   1. Ponerlo en `libros.json`, con colores de su portada, chips, búsqueda y temporada.
   2. Añadir `portadas/libro-<clave>.jpg`.
   3. Añadir 3 páginas en `paginas/libro-<clave>-1..3.jpg`: las del A+, sacadas del PDF con `pdftoppm -r 100`.
 - Para probar sin apuntar: `--prueba`. Si un reel se cancela, borrar su línea de `historial`.
+
+## 4b. Mezcla de contenidos con 1 libro nuevo por semana (Jorge, 24-dic)
+- Desde el lote del 11-ene-2027: **1 de cada 2 reels es de venta de un libro propio** (venta → otro → venta → otro). Sustituye al máximo anterior de 2 de venta por semana.
+- Los demás: gratis (LAMINA) y como máximo 1 de afiliado por semana.
+- **Publicación o carrusel con todos los libros**, para variar: portadas reales de los libros en venta, sin precios y para padres. En Instagram y Facebook. Se prepara y se enseña a Jorge antes de publicar el primero.
+- Medir por tipo (venta / gratis / carrusel). Dato de partida (15-dic, mediana de visualizaciones): Instagram gratis 82, venta 14,5; TikTok gratis 220, venta 248. Con 4 o más piezas de cada tipo, revisar la proporción con datos.
 
 ## 5. Reel de venta de LIBRO propio
 En la ficha:

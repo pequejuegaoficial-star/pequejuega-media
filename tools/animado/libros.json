@@ -119,5 +119,24 @@
    "12-01",
    "01-05"
   ]
+ },
+ "numeros": {
+  "titulo": "Mis primeros números",
+  "asin": "B0HXLXKKLF",
+  "busqueda": "Peque Juega números",
+  "comprobado": false,
+  "clave_web": "NUMEROS",
+  "fondos": [
+   "#bbf7d0",
+   "#fde68a",
+   "#a7f3d0",
+   "#bae6fd"
+  ],
+  "chips": [
+   "100 fichas",
+   "Punto y flecha",
+   "Del 0 al 20"
+  ],
+  "temporada": null
  }
 }
