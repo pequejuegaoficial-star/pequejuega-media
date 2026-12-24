@@ -218,11 +218,14 @@
     "aviso_tiktok": "",
     "redes": {
       "meta": "no",
-      "youtube": "pendiente",
+      "youtube": "programado",
       "tiktok": "no"
     },
     "lote": "2026-12-21",
-    "nota": "24-dic: no se pudo subir desde la tarea manual: pesa 61 MB y la subida de archivos de Claude en Chrome admite 10 MB como máximo. Opciones: Jorge lo sube a mano en YouTube Studio (programar 1-ene 12:00, vídeo normal, no creado para niños) o versión ligera (<10 MB) si Jorge acepta bajar calidad."
+    "nota": "24-dic: subido troceando el archivo (7 partes < 10 MB) y uniéndolo en la página (SHA-256 idéntico). Programado 1-ene 12:00, vídeo normal, no creado para niños.",
+    "ids": {
+      "youtube_id": "C8tOLVd8Lno"
+    }
   },
   {
     "fecha": "2027-01-01",

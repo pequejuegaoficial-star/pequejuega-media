@@ -40,3 +40,10 @@ Igual que hasta ahora (documento de estado → "TIKTOK" y claude/sesion-7dic.md)
 - **YouTube**: en la descripción NO escribir delante del texto por defecto (el último hashtag o la primera palabra se mezclan): ctrl+a, Supr y escribir todo, incluido el texto fijo del canal. La fecha se escribe en el calendario (`25 dic 2026` + Enter). Comprobar la hora: una vez se quedó en 0:00. Puede salir "Aún estamos comprobando tu contenido" → "Entendido" y entonces sí se programa.
 - **TikTok**: el calendario llega a 30 días. La lista de Publicaciones puede tardar unos segundos en mostrar el último programado: recargar antes de repetir (evita duplicados).
 - Medición: `python3 tools/analisis-nativo.py AAAA-MM-DD` cruza palabras × rendimiento desde `data/nativo-AAAA-MM-DD-videos.csv`.
+
+## 7. Vídeos de más de 10 MB (vídeo largo mensual) — truco del 24-dic
+La subida de archivos de Claude en Chrome admite como máximo ~10 MB por llamada. Para el largo (61 MB):
+1. `split -b 9000000 -d reels/largos/AAAA-MM-recopilacion.mp4 partes-largo/p` (en el directorio de trabajo; no subir al repo).
+2. En YouTube Studio → Contenido (sin `?d=ud`), crear con JS 7 `<input type=file class=pj-parte>` visibles, `file_upload` de cada parte en su input, **una llamada por parte**.
+3. JS: `new File([new Blob(partes,{type:'video/mp4'})], 'nombre.mp4', {type:'video/mp4'})` y comprobar el SHA-256 con `crypto.subtle.digest` frente a `sha256sum`.
+4. Crear → Subir vídeos (sin recargar la página) → al input del diálogo: `DataTransfer` con el File + evento `change`. Después, igual que el punto 2 (título, descripción, no creado para niños, Programar).
