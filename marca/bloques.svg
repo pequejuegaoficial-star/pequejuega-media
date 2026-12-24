@@ -1,0 +1,18 @@
+<svg viewBox="0 0 380 340" xmlns="http://www.w3.org/2000/svg" width="380" height="340">
+<ellipse cx="190" cy="318" rx="160" ry="14" fill="#2B2D42" opacity="0.15"/>
+<g stroke="#2B2D42" stroke-width="7" stroke-linejoin="round">
+<g transform="rotate(-5 100 240)"><polygon points="40,180 66,154 186,154 160,180" fill="#FF9E9E"/><polygon points="160,180 186,154 186,274 160,300" fill="#D94343"/><rect x="40" y="180" width="120" height="120" rx="12" fill="#FF6B6B"/></g>
+<g transform="rotate(4 270 240)"><polygon points="210,180 236,154 356,154 330,180" fill="#9BE3F7"/><polygon points="330,180 356,154 356,274 330,300" fill="#2BA8D6"/><rect x="210" y="180" width="120" height="120" rx="12" fill="#4CC9F0"/></g>
+<g transform="rotate(-3 185 100)"><polygon points="125,62 151,36 271,36 245,62" fill="#FFE68A"/><polygon points="245,62 271,36 271,156 245,182" fill="#F2B705"/><rect x="125" y="62" width="120" height="120" rx="12" fill="#FFD23F"/></g>
+</g>
+<g transform="rotate(-5 100 240)"><text x="100" y="272" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="88" fill="#FFFFFF" stroke="#2B2D42" stroke-width="7" paint-order="stroke">P</text></g>
+<g transform="rotate(4 270 240)"><text x="270" y="272" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="88" fill="#FFFFFF" stroke="#2B2D42" stroke-width="7" paint-order="stroke">J</text></g>
+<g transform="rotate(-3 185 100)">
+<circle cx="164" cy="112" r="10" fill="#2B2D42"/><circle cx="206" cy="112" r="10" fill="#2B2D42"/>
+<circle cx="167" cy="108" r="3.5" fill="#FFF"/><circle cx="209" cy="108" r="3.5" fill="#FFF"/>
+<circle cx="148" cy="138" r="10" fill="#FF6B9D" opacity="0.6"/><circle cx="222" cy="138" r="10" fill="#FF6B9D" opacity="0.6"/>
+<path d="M166 138 q19 24 38 0 z" fill="#FF6B6B" stroke="#2B2D42" stroke-width="6" stroke-linejoin="round"/>
+</g>
+<path d="M318 70 C292 52 294 28 310 28 C317 28 318 33 318 36 C319 33 321 28 327 28 C343 28 345 52 318 70 Z" fill="#FF6B9D" stroke="#2B2D42" stroke-width="6" stroke-linejoin="round" transform="rotate(12 318 50)"/>
+<path d="M58 120 l6 -12 M46 132 l-13 -4 M70 104 l2 -14" stroke="#2B2D42" stroke-width="5" stroke-linecap="round"/>
+</svg>
