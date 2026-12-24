@@ -389,10 +389,13 @@
     "aviso_tiktok": "",
     "redes": {
       "meta": "programado",
-      "youtube": "pendiente",
+      "youtube": "programado",
       "tiktok": "pendiente"
     },
-    "lote": "2026-12-21"
+    "lote": "2026-12-21",
+    "ids": {
+      "youtube_id": "nSyWC0656oY"
+    }
   },
   {
     "fecha": "2027-01-08",
