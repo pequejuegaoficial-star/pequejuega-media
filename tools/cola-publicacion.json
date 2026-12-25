@@ -345,10 +345,13 @@
   "aviso_tiktok": "Tu marca",
   "redes": {
    "meta": "programado",
-   "youtube": "pendiente",
+   "youtube": "programado",
    "tiktok": "pendiente"
   },
-  "lote": "2026-12-25"
+  "lote": "2026-12-25",
+  "ids": {
+   "youtube_id": "QnHRokyyqng"
+  }
  },
  {
   "fecha": "2027-01-03",
