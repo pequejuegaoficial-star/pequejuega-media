@@ -50,7 +50,19 @@ Desde el lote del 11-ene-2027. **1 de cada 2 reels lleva un libro propio** (libr
 
 De los reels con libro (3 en una semana de 6):
 - **2 de "actividad del libro"** (`"tipo": "actividad-libro"` en `tools/cola-publicacion.json`): enseñan a jugar y el libro sale como material. En las 4 redes.
-- **1 de venta directa** (punto 5): solo TikTok y YouTube. En Instagram y Facebook ese día sale un carrusel o nada (`"meta": "no"`).
+- **1 de venta directa** (punto 5): en las 4 redes, igual que todo (Jorge, 25-dic: «vamos a hacerlo igual en todas las plataformas»). Ese día sale también un carrusel a las 13:00.
+
+### Semana tipo (aprobada por Jorge el 25-dic)
+| Día | Reel (10/16/20 rotando) | Carrusel 13:00 |
+|---|---|---|
+| Lun | gratis | — |
+| Mar | actividad del libro | «Así es por dentro» |
+| Mié | gratis | — |
+| Jue | venta directa | «¿Qué cuaderno?» o «Así es por dentro» |
+| Vie | actividad del libro | — |
+| Sáb | afiliado (máx. 1/semana) o gratis | — |
+| Dom | gratis | — |
+Todo en Instagram, Facebook, TikTok y YouTube. Los días pueden moverse si el calendario del documento lo pide, manteniendo 2 de actividad, 1 de venta y 2 carruseles por semana.
 
 ### Cómo es un reel de "actividad del libro"
 - El libro lo elige `rotacion.js libro AAAA-MM-DD` (punto 4). Cuenta como reel de libro.
@@ -71,7 +83,7 @@ De los reels con libro (3 en una semana de 6):
 ### Prueba del 11 al 24 de enero (se mide el 28-ene)
 - 2 reels de actividad del libro por semana = 4.
 - Sigue si su mediana en Instagram llega al menos a la MITAD de la mediana de los reels gratis de las mismas fechas y con los mismos días publicados. Referencia a 24-dic: gratis 53 (n 16), venta 3,5 (n 10) → umbral orientativo 27 (con los datos del 15-dic era 41).
-- Si no llega: en Instagram, los libros solo en carruseles y mensajes.
+- Si no llega: en Instagram, los libros solo en carruseles y mensajes. Se mide igual la venta directa en Instagram (ahora también se publica allí).
 - TikTok y YouTube: comparar visualizaciones y tiempo medio con la venta directa (24-dic: TikTok venta 248 y 1,62 s, gratis 231 y 2,50 s; YouTube venta 208,5, gratis 220).
 
 ## 5. Reel de venta directa de LIBRO propio
