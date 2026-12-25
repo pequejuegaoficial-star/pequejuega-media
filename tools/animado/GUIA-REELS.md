@@ -32,13 +32,32 @@ Versión del 8-dic-2026, aprobada por Jorge en el chat del 8-dic. La sigue la ta
   3. Añadir 3 páginas en `paginas/libro-<clave>-1..3.jpg`: las del A+, sacadas del PDF con `pdftoppm -r 100`.
 - Para probar sin apuntar: `--prueba`. Si un reel se cancela, borrar su línea de `historial`.
 
-## 4b. Mezcla de contenidos con 1 libro nuevo por semana (Jorge, 24-dic)
-- Desde el lote del 11-ene-2027: **1 de cada 2 reels es de venta de un libro propio** (venta → otro → venta → otro). Sustituye al máximo anterior de 2 de venta por semana.
-- Los demás: gratis (LAMINA) y como máximo 1 de afiliado por semana.
-- **Publicación o carrusel con todos los libros**, para variar: portadas reales de los libros en venta, sin precios y para padres. En Instagram y Facebook. Se prepara y se enseña a Jorge antes de publicar el primero.
-- Medir por tipo (venta / gratis / carrusel). Dato de partida (15-dic, mediana de visualizaciones): Instagram gratis 82, venta 14,5; TikTok gratis 220, venta 248. Con 4 o más piezas de cada tipo, revisar la proporción con datos.
+## 4b. Mezcla de contenidos con 1 libro nuevo por semana (Jorge, 24 y 25-dic)
+Desde el lote del 11-ene-2027. **1 de cada 2 reels lleva un libro propio** (libro → otro → libro → otro). Sustituye al máximo anterior de 2 de venta por semana. Los demás: gratis (LAMINA) y como máximo 1 de afiliado por semana.
 
-## 5. Reel de venta de LIBRO propio
+De los reels con libro (3 en una semana de 6):
+- **2 de "actividad del libro"** (`"tipo": "actividad-libro"` en `tools/cola-publicacion.json`): enseñan a jugar y el libro sale como material. En las 4 redes.
+- **1 de venta directa** (punto 5): solo TikTok y YouTube. En Instagram y Facebook ese día sale un carrusel o nada (`"meta": "no"`).
+
+### Cómo es un reel de "actividad del libro"
+- El libro lo elige `rotacion.js libro AAAA-MM-DD` (punto 4). Cuenta como reel de libro.
+- Gancho: una actividad gratis que se hace en casa sin comprar nada, del tema del libro. Ejemplos: Letras, "3 juegos con la letra A"; Recortar, "¿Primeras tijeras? Empieza por aquí"; Números, "Cuenta del 1 al 5 con pinzas". Etiqueta "GRATIS · ...", dibujo de la actividad, NO la portada.
+- Idea 1: la actividad con el libro como material (`portada:<clave>` y sub "Con una ficha de nuestro cuaderno"). Ideas 2 y 3: la misma habilidad sin libro.
+- Escena `paginas` antes del cierre solo si no pasa de 23 s.
+- Cierre en Instagram y Facebook: `"boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"`. En TikTok y YouTube, el mismo vídeo; el texto manda a Instagram.
+- **Transparencia (obligatorio)**: decir siempre que es nuestro ("nuestro cuaderno") en pantalla y en el texto. En TikTok, "Avisar sobre el contenido → Tu marca". Nunca presentarlo como recomendación de otra persona.
+- Texto: actividad primero y, al final, "📘 La ficha es de nuestro cuaderno «<título>»." Sin precio.
+
+### Carrusel con todos los libros
+- 1 cada dos semanas, Instagram y Facebook: portadas reales, sin precios y para padres. El primero se enseña a Jorge antes de publicarlo.
+
+### Prueba del 11 al 24 de enero (se mide el 28-ene)
+- 2 reels de actividad del libro por semana = 4.
+- Sigue si su mediana en Instagram llega al menos a la MITAD de la mediana de los reels gratis de las mismas fechas y con los mismos días publicados. Referencia a 24-dic: gratis 53 (n 16), venta 3,5 (n 10) → umbral orientativo 27 (con los datos del 15-dic era 41).
+- Si no llega: en Instagram, los libros solo en carruseles y mensajes.
+- TikTok y YouTube: comparar visualizaciones y tiempo medio con la venta directa (24-dic: TikTok venta 248 y 1,62 s, gratis 231 y 2,50 s; YouTube venta 208,5, gratis 220).
+
+## 5. Reel de venta directa de LIBRO propio
 En la ficha:
 ```json
 "libro": "<clave>", "cta": "<cta de rotacion.js>",
