@@ -13,7 +13,7 @@ const TEMAS = [ // [tema, palabras, estilos que le van]; si empatan, gana el pri
   ['aprender', /trazo|l[aá]piz|letra|n[uú]mero|contar|escuela|vocal|garabato|aprend|emocion/g, ['lofi', 'piano', 'guitarra']],
   ['colorear', /color|pint|dibuj|crayon|crayones|marcador|nevera/g, ['ukelele', 'lofi', 'bossa']],
 ];
-const PESO_LIBRO = { trazos: 'aprender', numeros: 'aprender', recortar: 'manualidades', 100: 'colorear', 50: 'colorear', navidad: 'fiestas', reyes: 'fiestas' };
+const PESO_LIBRO = { trazos: 'aprender', numeros: 'aprender', letras: 'aprender', recortar: 'manualidades', 100: 'colorear', 50: 'colorear', navidad: 'fiestas', reyes: 'fiestas' };
 const ESTILOS = ['ukelele', 'marimba', 'lofi', 'piano', 'guitarra', 'bossa'];   // palmas, pizzicato, caja de música y festiva: descartados por Jorge
 
 function tema(ficha) {

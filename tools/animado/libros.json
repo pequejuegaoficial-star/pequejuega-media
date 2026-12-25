@@ -138,5 +138,24 @@
    "Del 0 al 20"
   ],
   "temporada": null
+ },
+ "letras": {
+  "titulo": "Mis primeras letras",
+  "asin": "B0HXM62XB8",
+  "busqueda": "Peque Juega letras",
+  "comprobado": false,
+  "clave_web": "LETRASLIBRO",
+  "fondos": [
+   "#fecaca",
+   "#fde68a",
+   "#bfdbfe",
+   "#fbcfe8"
+  ],
+  "chips": [
+   "100 fichas",
+   "Mayúscula y minúscula",
+   "Las 27 letras"
+  ],
+  "temporada": null
  }
 }
