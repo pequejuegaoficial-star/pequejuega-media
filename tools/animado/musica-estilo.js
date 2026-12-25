@@ -5,13 +5,16 @@
 const fs = require('fs'), path = require('path');
 const DIR = path.join(__dirname, 'fichas');
 const TEMAS = [ // [tema, palabras, estilos que le van]; si empatan, gana el primero
-  ['calma', /calma|dormir|tranquil|relaj|silencio|bajar el ritmo|algod[oó]n|purpurina|cuento|leer|abrazo/g, ['piano', 'lofi']],
-  ['fiestas', /navidad|nochebuena|reyes|adorno|[aá]rbol|guirnalda|corona|villancico/g, ['piano', 'guitarra', 'ukelele']],
-  ['cocina', /cocina|fruta|galleta|receta|cocinar|mesa/g, ['bossa', 'marimba']],
-  ['movimiento', /saltar|correr|torre|pelota|vasos|bolos|parque|circuito|encestar|cinta|baile|carrera|reto/g, ['marimba', 'ukelele', 'bossa']],
-  ['manualidades', /recort|tijera|pegar|manualidad|papel|cart[oó]n|rollo|construir|plastilina/g, ['marimba', 'guitarra', 'ukelele']],
-  ['aprender', /trazo|l[aá]piz|letra|n[uú]mero|contar|escuela|vocal|garabato|aprend|emocion/g, ['lofi', 'piano', 'guitarra']],
-  ['colorear', /color|pint|dibuj|crayon|crayones|marcador|nevera/g, ['ukelele', 'lofi', 'bossa']],
+  // Criterio (Jorge, 25-dic: «qué pega mejor según la psicología»): la energía de la música acompaña a la del contenido.
+  // Juego movido → tempo rápido y brillante; concentración o calma → lento y suave; manualidad o cocina → medio y cálido. Tabla en GUIA-REELS.md, punto 1b.
+  ['calma', /calma|dormir|tranquil|relaj|silencio|bajar el ritmo|algod[oó]n|purpurina|cuento|leer|abrazo/g, ['lofi', 'piano']],
+  ['aprender', /trazo|l[aá]piz|letra|n[uú]mero|contar|escuela|vocal|garabato|aprend|emocion|concentra|ficha/g, ['piano', 'lofi']],
+  ['movimiento', /saltar|correr|torre|pelota|vasos|bolos|parque|circuito|encestar|cinta|baile|carrera|reto|nieve|esconder/g, ['ukelele', 'marimba']],
+  ['fiestas', /navidad|nochebuena|reyes|adorno|[aá]rbol|guirnalda|corona|villancico|cumplea/g, ['ukelele', 'guitarra', 'marimba']],
+  ['regalos', /regalo|juguete|sorpresa/g, ['marimba', 'ukelele']],
+  ['manualidades', /recort|tijera|pegar|manualidad|papel|cart[oó]n|rollo|construir|plastilina/g, ['marimba', 'bossa']],
+  ['cocina', /cocina|fruta|galleta|receta|cocinar|mesa/g, ['bossa', 'guitarra']],
+  ['colorear', /color|pint|dibuj|crayon|crayones|marcador|nevera/g, ['guitarra', 'bossa', 'ukelele']],
 ];
 const PESO_LIBRO = { trazos: 'aprender', numeros: 'aprender', letras: 'aprender', recortar: 'manualidades', 100: 'colorear', 50: 'colorear', navidad: 'fiestas', reyes: 'fiestas' };
 const ESTILOS = ['ukelele', 'marimba', 'lofi', 'piano', 'guitarra', 'bossa'];   // palmas, pizzicato, caja de música y festiva: descartados por Jorge

@@ -47,3 +47,8 @@ La subida de archivos de Claude en Chrome admite como máximo ~10 MB por llamada
 2. En YouTube Studio → Contenido (sin `?d=ud`), crear con JS 7 `<input type=file class=pj-parte>` visibles, `file_upload` de cada parte en su input, **una llamada por parte**.
 3. JS: `new File([new Blob(partes,{type:'video/mp4'})], 'nombre.mp4', {type:'video/mp4'})` y comprobar el SHA-256 con `crypto.subtle.digest` frente a `sha256sum`.
 4. Crear → Subir vídeos (sin recargar la página) → al input del diálogo: `DataTransfer` con el File + evento `change`. Después, igual que el punto 2 (título, descripción, no creado para niños, Programar).
+
+## 8. Carruseles (desde el 29-dic; entradas con `"tipo": "carrusel"` en la cola)
+- **Instagram + Facebook**: en Meta Business Suite, **Crear publicación** (NO el compositor de reels). «Publicar en» Peque Juega + pequejuega.oficial. «Añadir foto» → subir las imágenes de `imagenes` EN ORDEN (01, 02…; mismo truco del input del punto 1.3; file_upload admite varias rutas, ~10 MB por llamada y cada imagen pesa ~0,1 MB). Comprobar que la vista previa de Instagram sale como carrusel con todas. Texto `texto_ig`. Programar (NUNCA «Publicar» ni «Compartir»), fecha y hora en las dos filas.
+- **YouTube y TikTok**: el vídeo de `archivo` (reels/carruseles/…) igual que un reel (puntos 2 y 3). YouTube: no creado para niños. TikTok: «Tu marca».
+- La primera vez es una prueba: si Meta Business Suite no deja hacer carrusel con varias fotos en Instagram, programar la parte que sí funcione, dejar esa red en `pendiente` y anotar qué pasó aquí.

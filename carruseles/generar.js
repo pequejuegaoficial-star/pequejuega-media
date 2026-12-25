@@ -1,7 +1,7 @@
-// Carrusel "todos los libros" (IG+FB) 1080x1350. Uso: node carruseles/generar.js carruseles/2027-01-libros
+// Carrusel "todos los libros" (IG+FB) 1080x1350. Uso: node carruseles/generar.js carruseles/<carpeta>
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
-const out = process.argv[2] || 'carruseles/2027-01-libros';
+const out = process.argv[2] || 'carruseles/<carpeta>';
 const R = p => 'file://' + path.resolve(p);
 const libros = [
   { k:'100', edad:'1–3 años', t:'Mi primer libro para colorear', d:'100 dibujos grandes, de una sola cara, con letras y números para empezar.', bg:'#D6F3FC', ac:'#4CC9F0' },

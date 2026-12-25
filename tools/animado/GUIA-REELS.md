@@ -9,6 +9,19 @@ Versión del 8-dic-2026, aprobada por Jorge en el chat del 8-dic. La sigue la ta
 - Gancho + 3 ideas + cierre. `gancho_tipo` según el calendario del test de ganchos.
 - Revisión obligatoria con `--fotos` antes de renderizar, mirando la tira.
 
+## 1b. Música según lo que enseña (Jorge, 25-dic: «qué pega mejor según la psicología para vender más»)
+La energía de la música va con la del contenido. Lo elige solo `musica-estilo.js`; si un reel no encaja en ningún tema, se elige el estilo que lleva más tiempo sin salir.
+| Contenido | Estilos | Por qué |
+|---|---|---|
+| Juegos movidos (saltar, correr, pelota, nieve, retos) | ukelele, marimba | Tempo rápido y brillante: más activación, invita a jugar ya |
+| Fiestas, cumpleaños, regalos y juguetes | ukelele, marimba, guitarra | Alegría y celebración; la música alegre acompaña el gasto en regalos |
+| Manualidades, recortar, cocina | marimba, bossa, guitarra | Activación media y cálida: curiosidad sin prisa |
+| Colorear (1–3 años) | guitarra, bossa, ukelele | Cálido y tierno, tiempo en familia |
+| Trazos, letras, números, fichas (concentración) | piano, lofi | Tempo lento: asociado a estudio y calma; deja leer el texto y mirar las páginas |
+| Calma, dormir, rutinas | lofi, piano | Baja activación |
+| Carruseles en vídeo (páginas del libro) | piano o lofi (libros de concentración); bossa o guitarra (colorear y todos los libros) | Música lenta = más tiempo mirando |
+Base: los estudios clásicos de música en tiendas (con música lenta la gente se queda más tiempo y compra más) y de música que encaja con el producto (la música que encaja empuja la compra). Son de tiendas y anuncios, no de reels: se comprueba con nuestros datos (tiempo medio por estilo con n ≥ 4 por estilo, en la medición de los lunes) y, si un estilo va ≥ 20 % peor dentro del mismo tipo de reel, sale de su tema.
+
 ## 2. Estilo visual (Jorge, 8-dic)
 - **Fondo de un color liso y lo de delante colorido**, con pasteles vivos (nunca neón ni fosforito) y que contraste con el fondo.
 - Dibujos con relleno de color, contorno oscuro grueso y sombra oscura desplazada. Nada casi blanco ni del mismo tono que el fondo.
@@ -48,8 +61,12 @@ De los reels con libro (3 en una semana de 6):
 - **Transparencia (obligatorio)**: decir siempre que es nuestro ("nuestro cuaderno") en pantalla y en el texto. En TikTok, "Avisar sobre el contenido → Tu marca". Nunca presentarlo como recomendación de otra persona.
 - Texto: actividad primero y, al final, "📘 La ficha es de nuestro cuaderno «<título>»." Sin precio.
 
-### Carrusel con todos los libros
-- 1 cada dos semanas, Instagram y Facebook: portadas reales, sin precios y para padres. El primero se enseña a Jorge antes de publicarlo.
+### Carruseles (Jorge, 25-dic: «ve subiendo desde esta semana que entra»; le gustan los tonos pastel)
+- **2 por semana** desde el 28-dic. En Instagram y Facebook como carrusel de fotos (1080×1350) y, el mismo día, en TikTok y YouTube como vídeo vertical con las mismas imágenes (`python3 carruseles/video.py <carpeta> <música> reels/carruseles/<carpeta>.mp4`, unos 21 s). Hora distinta de la del reel del día (13:00 por defecto). Con el reel, son 2 publicaciones ese día por red (el máximo).
+- Tipos, alternando: (a) **«¿Qué cuaderno para tu peque?»** con todos los libros por edad (`carruseles/generar.js`), 1 cada 2–3 semanas con los libros que haya; (b) **«Así es por dentro»** de un libro (`node carruseles/por-dentro.js <clave> <carpeta>`): portada, 6 páginas reales con un texto corto que diga lo que hay en la página y cierre con edad, chips y «Comenta LIBRO». Libro por `rotacion.js libro` o el más nuevo; textos y páginas en `carruseles/por-dentro.json`. Las páginas salen de `final/Interior-*.pdf` de pequejuega-libros (`pdftoppm -r 110 -jpeg -f N -l N -singlefile`) a `carruseles/paginas/`. Si un libro aún no tiene páginas allí y la tarea no tiene ese repo, usar otro libro.
+- Sin precios, para padres, sin datos inventados; los textos de las páginas describen lo que se ve en ellas (mirarlas antes). Revisar con una hoja de contacto antes de dar por bueno.
+- Carpeta `carruseles/AAAA-MM-DD-tema/` (01.jpg…) + entrada en la cola con `"tipo": "carrusel"`, `"imagenes"` (lista en orden), `"archivo"` (el vídeo) y las 3 redes en `pendiente`. TikTok: aviso «Tu marca»; texto que manda a Instagram (LIBRO).
+- Se mide como un tipo más (IG: visualizaciones/alcance, guardados y compartidos; TikTok/YouTube: como reels). Con n ≥ 4, se compara con los reels de venta y los de actividad del libro.
 
 ### Prueba del 11 al 24 de enero (se mide el 28-ene)
 - 2 reels de actividad del libro por semana = 4.

@@ -1,0 +1,116 @@
+{
+ "numeros": {
+  "titulo": "Mis primeros números",
+  "edad": "3–5 años",
+  "gancho": "Así aprende los números del 0 al 20",
+  "bg": "#DDF7E6",
+  "ac": "#2FB36B",
+  "paginas": [
+   [
+    "numeros-003",
+    "Conoce el número"
+   ],
+   [
+    "numeros-007",
+    "Busca y colorea"
+   ],
+   [
+    "numeros-040",
+    "Colorea por números"
+   ],
+   [
+    "numeros-042",
+    "Une los puntos"
+   ],
+   [
+    "numeros-095",
+    "Nivel 3: hasta el 20"
+   ],
+   [
+    "numeros-104",
+    "¡Diploma al terminar!"
+   ]
+  ],
+  "chips": [
+   "100 fichas",
+   "3 niveles",
+   "Del 0 al 20"
+  ]
+ },
+ "letras": {
+  "titulo": "Mis primeras letras",
+  "edad": "3–5 años",
+  "gancho": "Así aprende sus primeras letras",
+  "bg": "#FFE4EF",
+  "ac": "#FF6B9D",
+  "paginas": [
+   [
+    "letras-003",
+    "Cada letra con su dibujo"
+   ],
+   [
+    "letras-004",
+    "Mayúscula y minúscula"
+   ],
+   [
+    "letras-006",
+    "¿Qué letra falta?"
+   ],
+   [
+    "letras-029",
+    "¿Cuáles empiezan por M?"
+   ],
+   [
+    "letras-101",
+    "Completa el abecedario"
+   ],
+   [
+    "letras-104",
+    "¡Diploma al terminar!"
+   ]
+  ],
+  "chips": [
+   "100 fichas",
+   "Las 27 letras",
+   "3 niveles"
+  ]
+ },
+ "trazos": {
+  "titulo": "Mis primeros trazos",
+  "edad": "2–4 años",
+  "gancho": "Del garabato al primer trazo",
+  "bg": "#EDE7FF",
+  "ac": "#8B6CF0",
+  "paginas": [
+   [
+    "trazos-003",
+    "Primero, líneas rectas"
+   ],
+   [
+    "trazos-028",
+    "Luego, picos"
+   ],
+   [
+    "trazos-040",
+    "Ondas"
+   ],
+   [
+    "trazos-060",
+    "Espirales"
+   ],
+   [
+    "trazos-068",
+    "Formas"
+   ],
+   [
+    "trazos-088",
+    "Y al final, vocales y números"
+   ]
+  ],
+  "chips": [
+   "100 fichas",
+   "Punto y flecha",
+   "De fácil a difícil"
+  ]
+ }
+}
