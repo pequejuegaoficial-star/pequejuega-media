@@ -1,0 +1,46 @@
+{
+  "musica": "marimba-5",
+ "fecha": "2027-01-16",
+ "slug": "dia-de-lluvia",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "afiliado": "LLUVIA",
+ "cta": "palabra",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "PUBLICIDAD",
+   "titulo": "*3 ideas* para jugar aunque llueva",
+   "sub": "Ropa de agua para salir con tu peque",
+   "dibujo": "chubasquero"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Botas de agua y a saltar charcos",
+   "dibujo": "botas-agua",
+   "sub": "El charco más grande gana"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Un conjunto impermeable",
+   "dibujo": "chubasquero",
+   "sub": "Chaqueta y pantalón para jugar fuera"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Mono impermeable de una pieza",
+   "dibujo": "charco",
+   "sub": "Para los más peques, y al charco"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Botas, conjunto y mono, con enlace",
+   "boton": "Comenta LLUVIA 👇 y te mando los enlaces",
+   "dibujo": "botas-agua"
+  }
+ ]
+}

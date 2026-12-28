@@ -1,9 +1,5 @@
 {
- "bolsa": [
-  "50",
-  "trazos",
-  "100"
- ],
+ "bolsa": [],
  "historial": [
   {
    "fecha": "2026-12-09",
@@ -209,6 +205,36 @@
    "portada": "portada:recortar",
    "titulo": "Aprendo a recortar",
    "busqueda": "Peque Juega recortar"
+  },
+  {
+   "fecha": "2027-01-12",
+   "tipo": "libro",
+   "clave": "50",
+   "cta": "libro",
+   "cta_tocaba": "libro",
+   "portada": "portada:50",
+   "titulo": "¡Para colgar en la nevera!",
+   "busqueda": "Peque Juega para colgar en la nevera"
+  },
+  {
+   "fecha": "2027-01-14",
+   "tipo": "libro",
+   "clave": "trazos",
+   "cta": "amazon",
+   "cta_tocaba": "amazon",
+   "portada": "portada:trazos",
+   "titulo": "Mis primeros trazos",
+   "busqueda": "Peque Juega trazos"
+  },
+  {
+   "fecha": "2027-01-15",
+   "tipo": "libro",
+   "clave": "100",
+   "cta": "libro",
+   "cta_tocaba": "libro",
+   "portada": "portada:100",
+   "titulo": "Mi primer libro para colorear",
+   "busqueda": "Mi primer libro para colorear Peque Juega"
   }
  ]
 }

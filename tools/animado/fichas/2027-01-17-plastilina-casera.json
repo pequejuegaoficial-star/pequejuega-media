@@ -1,0 +1,43 @@
+{
+  "musica": "bossa-4",
+ "fecha": "2027-01-17",
+ "slug": "plastilina-casera",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "contrario",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · RECETA FÁCIL",
+   "titulo": "*No compres* plastilina: hazla en casa",
+   "sub": "Con harina, sal y agua",
+   "dibujo": "plastilina"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "2 tazas de harina y 1 de sal",
+   "dibujo": "icono:tools-kitchen-2",
+   "sub": "Y agua poco a poco"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Unas gotas de colorante y amasa",
+   "dibujo": "rodillo-masa",
+   "sub": "Hasta que no se pegue en las manos"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Moldes, rodillo y ¡a jugar!",
+   "dibujo": "icono:cookie",
+   "sub": "No es para comer: guárdala en un bote"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para el próximo día en casa",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

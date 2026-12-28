@@ -112,5 +112,57 @@
    "Punto y flecha",
    "De fácil a difícil"
   ]
+ },
+ "recortar": {
+  "titulo": "Aprendo a recortar",
+  "edad": "3–4 años",
+  "gancho": "Sus primeras tijeras, paso a paso",
+  "bg": "#FFF1C7",
+  "ac": "#F4A100",
+  "paginas": [
+   [
+    "recortar-p1",
+    "Primero, cortes rectos"
+   ],
+   [
+    "recortar-p2",
+    "Luego, olas"
+   ],
+   [
+    "recortar-p3",
+    "Y al final, recorta y pega"
+   ]
+  ],
+  "chips": [
+   "50 láminas",
+   "Rectas y curvas",
+   "Recorta y pega"
+  ]
+ },
+ "100": {
+  "titulo": "Mi primer libro para colorear",
+  "edad": "1–3 años",
+  "gancho": "Un dibujo y una palabra en cada página",
+  "bg": "#D6F3FC",
+  "ac": "#4CC9F0",
+  "paginas": [
+   [
+    "100-p1",
+    "C de caracol"
+   ],
+   [
+    "100-p2",
+    "R de ratón"
+   ],
+   [
+    "100-p3",
+    "Dibujos grandes, una sola cara"
+   ]
+  ],
+  "chips": [
+   "100 dibujos",
+   "Letras y números",
+   "Una sola cara"
+  ]
  }
 }

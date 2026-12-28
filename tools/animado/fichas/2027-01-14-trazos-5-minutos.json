@@ -1,0 +1,48 @@
+{
+  "musica": "lofi-3",
+ "fecha": "2027-01-14",
+ "slug": "trazos-5-minutos",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "libro": "trazos",
+ "cta": "amazon",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "MIS PRIMEROS TRAZOS",
+   "titulo": "*5 minutos* al día con un lápiz",
+   "sub": "Del garabato al primer trazo",
+   "dibujo": "portada:trazos"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Una ficha de trazos cada día",
+   "dibujo": "portada:trazos",
+   "sub": "Punto y flecha: sabe dónde empezar"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Primero con el dedo, luego el lápiz",
+   "dibujo": "lapiz-trazo",
+   "sub": "Repasa el camino antes de pintar"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Para antes de que se canse",
+   "dibujo": "icono:hourglass",
+   "sub": "Mejor poco y con ganas"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mis primeros trazos",
+   "dibujo": "portada:trazos"
+  }
+ ]
+}

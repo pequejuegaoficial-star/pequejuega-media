@@ -1,0 +1,43 @@
+{
+  "musica": "marimba-4",
+ "fecha": "2027-01-13",
+ "slug": "caja-de-huevos",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "curiosidad",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · MANUALIDAD",
+   "titulo": "*¿Para qué sirve* una caja de huevos?",
+   "sub": "Antes de tirarla: 3 juegos",
+   "dibujo": "caja-huevos"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Un color en cada hueco",
+   "dibujo": "bolas-papel",
+   "sub": "Bolas de papel de colores"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Cuenta y llena: 1, 2, 3…",
+   "dibujo": "icono:numbers",
+   "sub": "Tú dices un número, tu peque lo llena"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Píntala y haz una oruga",
+   "dibujo": "brocha",
+   "sub": "Tú recortas una fila, tu peque decora"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo antes de reciclar la caja",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

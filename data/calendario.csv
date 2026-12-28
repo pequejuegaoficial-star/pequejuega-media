@@ -37,3 +37,12 @@ fecha,hora,papel,tipo,estado,gancho
 2027-01-08,10:00,brazo 10:00,afiliado ORDEN · cta perfil · ordenar-juguetes,en cola (pendiente),contrario
 2027-01-09,16:00,brazo 16:00,gratis LAMINA · juegos-de-nieve-en-casa,en cola (pendiente),número/tiempo
 2027-01-10,20:00,brazo 20:00,venta cuaderno recortar (rotacion.js) · cta amazon · recortar-tira-entera,en cola (pendiente),pregunta reto
+2027-01-11,16:00,brazo 16:00,gratis LAMINA · juegos-con-pinzas,en cola (pendiente),número/tiempo
+2027-01-12,13:00,carrusel (fuera del test),carrusel por dentro RECORTAR · cta libro,en cola (pendiente),—
+2027-01-12,20:00,brazo 20:00,actividad del libro 50 (rotacion.js) · colorear-con-bastoncillos,en cola (pendiente),problema
+2027-01-13,10:00,brazo 10:00,gratis LAMINA · caja-de-huevos,en cola (pendiente),curiosidad
+2027-01-14,13:00,carrusel (fuera del test),carrusel por dentro 100 · cta libro,en cola (pendiente),—
+2027-01-14,16:00,brazo 16:00,venta cuaderno trazos (rotacion.js) · cta amazon · trazos-5-minutos,en cola (pendiente),número/tiempo
+2027-01-15,20:00,brazo 20:00,actividad del libro 100 (rotacion.js) · cosas-con-c,en cola (pendiente),pregunta reto
+2027-01-16,16:00,brazo 16:00,afiliado LLUVIA · cta palabra · dia-de-lluvia,en cola (pendiente),número/tiempo
+2027-01-17,10:00,brazo 10:00,gratis LAMINA · plastilina-casera,en cola (pendiente),contrario

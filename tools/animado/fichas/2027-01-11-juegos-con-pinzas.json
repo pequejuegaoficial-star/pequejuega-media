@@ -1,0 +1,43 @@
+{
+  "musica": "bossa-3",
+ "fecha": "2027-01-11",
+ "slug": "juegos-con-pinzas",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "número/tiempo",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · JUEGOS EN CASA",
+   "titulo": "*3 juegos* con pinzas de la ropa",
+   "sub": "Sin pantallas y sin comprar nada",
+   "dibujo": "pinzas-ropa"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Pasa pompones de un bol a otro",
+   "dibujo": "algodon-pinza",
+   "sub": "La pinza hace de grúa"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Pinzas del color de cada plato",
+   "dibujo": "icono:palette",
+   "sub": "Colorea el borde y a emparejar"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Un tendedero para sus dibujos",
+   "dibujo": "dibujo-dia",
+   "sub": "Cuelga lo que pinte hoy"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Guárdalo para la próxima tarde en casa",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis"
+  }
+ ]
+}

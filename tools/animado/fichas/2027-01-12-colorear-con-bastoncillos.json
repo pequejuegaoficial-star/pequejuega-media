@@ -1,0 +1,49 @@
+{
+  "musica": "guitarra-3",
+ "fecha": "2027-01-12",
+ "slug": "colorear-con-bastoncillos",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "problema",
+ "libro": "50",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · COLOREAR",
+   "titulo": "*¿Se aburre* de colorear? Prueba esto",
+   "sub": "Con lo que ya tienes en casa",
+   "dibujo": "cera"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Pinta con bastoncillos de algodón",
+   "dibujo": "portada:50",
+   "sub": "Con una ficha de nuestro cuaderno"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Crayones partidos por la mitad",
+   "dibujo": "lapices",
+   "sub": "Más cortos, más fáciles de agarrar"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Colorear a medias, tú y tu peque",
+   "dibujo": "corazon",
+   "sub": "Tú un lado, tu peque el otro"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: ¡Para colgar en la nevera!",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis",
+   "dibujo": "portada:50"
+  }
+ ]
+}

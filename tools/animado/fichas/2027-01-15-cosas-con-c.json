@@ -1,0 +1,49 @@
+{
+  "musica": "ukelele-5",
+ "fecha": "2027-01-15",
+ "slug": "cosas-con-c",
+ "ganchoSinEntrada": true,
+ "ritmoRapido": true,
+ "gancho_tipo": "pregunta reto",
+ "libro": "100",
+ "cta": "libro",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "etiqueta": "GRATIS · JUEGO DE LETRAS",
+   "titulo": "*¿3 cosas* con la letra C?",
+   "sub": "Un juego para hoy en casa",
+   "dibujo": "letras-iman"
+  },
+  {
+   "tipo": "idea",
+   "n": 1,
+   "titulo": "Colorea la C de caracol",
+   "dibujo": "portada:100",
+   "sub": "Con una ficha de nuestro cuaderno"
+  },
+  {
+   "tipo": "idea",
+   "n": 2,
+   "titulo": "Busca por casa cosas con C",
+   "dibujo": "lupa-colores",
+   "sub": "Cuchara, calcetín, cojín…"
+  },
+  {
+   "tipo": "idea",
+   "n": 3,
+   "titulo": "Dibuja la C en una bandeja de sal",
+   "dibujo": "icono:abc",
+   "sub": "Con el dedo; agitas y se borra"
+  },
+  {
+   "tipo": "paginas"
+  },
+  {
+   "tipo": "cierre",
+   "frase": "Nuestro cuaderno: Mi primer libro para colorear",
+   "boton": "Comenta LAMINA 👇 y te mando 4 láminas gratis",
+   "dibujo": "portada:100"
+  }
+ ]
+}
