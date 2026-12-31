@@ -674,10 +674,13 @@
   "aviso_tiktok": "",
   "redes": {
    "meta": "pendiente",
-   "youtube": "pendiente",
+   "youtube": "programado",
    "tiktok": "pendiente"
   },
-  "lote": "2026-12-28"
+  "lote": "2026-12-28",
+  "ids": {
+   "youtube_id": "I27TJH52MEk"
+  }
  },
  {
   "fecha": "2027-01-12",
